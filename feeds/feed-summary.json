@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-01T07:57:40.683166",
+  "generated": "2026-12-02T09:34:33.329524",
   "feeds": {
     "abuseipdb-ips.json": {
       "source": "abuseipdb",
-      "updated": "2026-12-01T07:57:36.887746",
+      "updated": "2026-12-02T09:34:29.647283",
       "count": 10000
     },
     "feed-summary.json": {
@@ -13,7 +13,7 @@
     },
     "greynoise-scanners.json": {
       "source": "greynoise",
-      "updated": "2026-12-01T07:57:38.579952",
+      "updated": "2026-12-02T09:34:31.191036",
       "count": {
         "malicious": 0,
         "benign": 0
@@ -21,26 +21,26 @@
     },
     "feodo-c2.json": {
       "source": "feodo_tracker",
-      "updated": "2026-12-01T07:57:39.943448",
+      "updated": "2026-12-02T09:34:32.789680",
       "count": 1
     },
     "spamhaus-drop.json": {
       "source": "spamhaus",
-      "updated": "2026-12-01T07:57:38.845759",
-      "count": 1817
+      "updated": "2026-12-02T09:34:31.510226",
+      "count": 1846
     },
     "alienvault-indicators.json": {
       "source": "alienvault_otx",
-      "updated": "2026-12-01T07:57:37.541988",
+      "updated": "2026-12-02T09:34:30.361486",
       "count": {
-        "ips": 37,
-        "domains": 440,
-        "hashes": 948
+        "ips": 63,
+        "domains": 455,
+        "hashes": 1063
       }
     },
     "urlhaus-malware.json": {
       "source": "urlhaus",
-      "updated": "2026-12-01T07:57:39.736217",
+      "updated": "2026-12-02T09:34:32.422518",
       "count": {
         "urls": 0,
         "payloads": 0
