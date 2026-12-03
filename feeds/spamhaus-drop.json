@@ -1,7 +1,7 @@
 {
   "source": "spamhaus",
-  "updated": "2026-12-02T09:34:31.510226",
-  "count": 1846,
+  "updated": "2026-12-03T13:56:42.622801",
+  "count": 1849,
   "data": [
     {
       "cidr": "1.10.16.0/20",
@@ -503,6 +503,13 @@
     {
       "cidr": "31.76.32.0/24",
       "reference": "SBL698391",
+      "feed": "drop",
+      "source": "spamhaus",
+      "threat_type": "spam_botnet"
+    },
+    {
+      "cidr": "31.76.118.0/24",
+      "reference": "SBL701658",
       "feed": "drop",
       "source": "spamhaus",
       "threat_type": "spam_botnet"
@@ -1678,14 +1685,14 @@
     },
     {
       "cidr": "62.60.226.0/24",
-      "reference": "SBL671779",
+      "reference": "SBL697779",
       "feed": "drop",
       "source": "spamhaus",
       "threat_type": "spam_botnet"
     },
     {
       "cidr": "62.60.226.0/24",
-      "reference": "SBL697779",
+      "reference": "SBL671779",
       "feed": "drop",
       "source": "spamhaus",
       "threat_type": "spam_botnet"
@@ -1693,6 +1700,13 @@
     {
       "cidr": "62.204.41.0/24",
       "reference": "SBL690073",
+      "feed": "drop",
+      "source": "spamhaus",
+      "threat_type": "spam_botnet"
+    },
+    {
+      "cidr": "62.233.51.0/24",
+      "reference": "SBL701608",
       "feed": "drop",
       "source": "spamhaus",
       "threat_type": "spam_botnet"
@@ -9363,6 +9377,20 @@
       "threat_type": "spam_botnet"
     },
     {
+      "cidr": "199.84.184.0/21",
+      "reference": "SBL701668",
+      "feed": "drop",
+      "source": "spamhaus",
+      "threat_type": "spam_botnet"
+    },
+    {
+      "cidr": "199.84.192.0/20",
+      "reference": "SBL701669",
+      "feed": "drop",
+      "source": "spamhaus",
+      "threat_type": "spam_botnet"
+    },
+    {
       "cidr": "199.84.216.0/21",
       "reference": "SBL698149",
       "feed": "drop",
@@ -10604,13 +10632,6 @@
     {
       "cidr": "204.140.104.0/21",
       "reference": "SBL624894",
-      "feed": "drop",
-      "source": "spamhaus",
-      "threat_type": "spam_botnet"
-    },
-    {
-      "cidr": "204.140.112.0/21",
-      "reference": "SBL624895",
       "feed": "drop",
       "source": "spamhaus",
       "threat_type": "spam_botnet"
