@@ -1,7 +1,7 @@
 {
   "source": "spamhaus",
-  "updated": "2026-12-07T04:49:37.352440",
-  "count": 1849,
+  "updated": "2026-12-07T17:40:25.395367",
+  "count": 1848,
   "data": [
     {
       "cidr": "1.10.16.0/20",
@@ -1819,13 +1819,6 @@
     {
       "cidr": "64.116.200.0/21",
       "reference": "SBL635859",
-      "feed": "drop",
-      "source": "spamhaus",
-      "threat_type": "spam_botnet"
-    },
-    {
-      "cidr": "64.204.37.0/24",
-      "reference": "SBL700738",
       "feed": "drop",
       "source": "spamhaus",
       "threat_type": "spam_botnet"
