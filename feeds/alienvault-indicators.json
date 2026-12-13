@@ -1,10 +1,10 @@
 {
   "source": "alienvault_otx",
-  "updated": "2026-12-12T12:37:38.004570",
+  "updated": "2026-12-13T07:06:59.852364",
   "counts": {
     "ips": 119,
-    "domains": 136,
-    "hashes": 711
+    "domains": 138,
+    "hashes": 682
   },
   "data": {
     "ips": [
@@ -2406,6 +2406,170 @@
       }
     ],
     "domains": [
+      {
+        "value": "verify.apartments-review.sbs",
+        "pulse": "Fake Zillow pages use ClickFix NetSupport RAT to target apartment hunters",
+        "tags": [
+          "clickfix",
+          "powershell",
+          "netsupport rat",
+          "apartment scam",
+          "social engineering",
+          "remote access",
+          "rental fraud",
+          "fake zillow"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-13T00:42:00"
+      },
+      {
+        "value": "asgrsv.com",
+        "pulse": "Fake Zillow pages use ClickFix NetSupport RAT to target apartment hunters",
+        "tags": [
+          "clickfix",
+          "powershell",
+          "netsupport rat",
+          "apartment scam",
+          "social engineering",
+          "remote access",
+          "rental fraud",
+          "fake zillow"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-13T00:42:00"
+      },
+      {
+        "value": "asgomd.com",
+        "pulse": "Fake Zillow pages use ClickFix NetSupport RAT to target apartment hunters",
+        "tags": [
+          "clickfix",
+          "powershell",
+          "netsupport rat",
+          "apartment scam",
+          "social engineering",
+          "remote access",
+          "rental fraud",
+          "fake zillow"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-13T00:42:00"
+      },
+      {
+        "value": "apartments-review8509831.sbs",
+        "pulse": "Fake Zillow pages use ClickFix NetSupport RAT to target apartment hunters",
+        "tags": [
+          "clickfix",
+          "powershell",
+          "netsupport rat",
+          "apartment scam",
+          "social engineering",
+          "remote access",
+          "rental fraud",
+          "fake zillow"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-13T00:42:00"
+      },
+      {
+        "value": "soxnewwork.homedns.org",
+        "pulse": "ScreenConnect Attack: SCKit Turns Remote Support Into an Attack Platform",
+        "tags": [
+          "toolboxrelayuploader",
+          "cookie-theft",
+          "screenconnect",
+          "session-hijacking",
+          "msp-targeting",
+          "cve-2026-84869",
+          "relaytrap",
+          "lateral-movement",
+          "technician-compromise",
+          "guest-to-host",
+          "remote-management-abuse",
+          "sckit"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-12T16:40:40"
+      },
+      {
+        "value": "sc.payproofkit.com",
+        "pulse": "ScreenConnect Attack: SCKit Turns Remote Support Into an Attack Platform",
+        "tags": [
+          "toolboxrelayuploader",
+          "cookie-theft",
+          "screenconnect",
+          "session-hijacking",
+          "msp-targeting",
+          "cve-2026-84869",
+          "relaytrap",
+          "lateral-movement",
+          "technician-compromise",
+          "guest-to-host",
+          "remote-management-abuse",
+          "sckit"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-12T16:40:40"
+      },
+      {
+        "value": "ns.mo7sen.dev",
+        "pulse": "ScreenConnect Attack: SCKit Turns Remote Support Into an Attack Platform",
+        "tags": [
+          "toolboxrelayuploader",
+          "cookie-theft",
+          "screenconnect",
+          "session-hijacking",
+          "msp-targeting",
+          "cve-2026-84869",
+          "relaytrap",
+          "lateral-movement",
+          "technician-compromise",
+          "guest-to-host",
+          "remote-management-abuse",
+          "sckit"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-12T16:40:40"
+      },
+      {
+        "value": "newnewnew.gotdns.org",
+        "pulse": "ScreenConnect Attack: SCKit Turns Remote Support Into an Attack Platform",
+        "tags": [
+          "toolboxrelayuploader",
+          "cookie-theft",
+          "screenconnect",
+          "session-hijacking",
+          "msp-targeting",
+          "cve-2026-84869",
+          "relaytrap",
+          "lateral-movement",
+          "technician-compromise",
+          "guest-to-host",
+          "remote-management-abuse",
+          "sckit"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-12T16:40:40"
+      },
+      {
+        "value": "cdn007-digitaldownloads.com",
+        "pulse": "ScreenConnect Attack: SCKit Turns Remote Support Into an Attack Platform",
+        "tags": [
+          "toolboxrelayuploader",
+          "cookie-theft",
+          "screenconnect",
+          "session-hijacking",
+          "msp-targeting",
+          "cve-2026-84869",
+          "relaytrap",
+          "lateral-movement",
+          "technician-compromise",
+          "guest-to-host",
+          "remote-management-abuse",
+          "sckit"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-12T16:40:40"
+      },
       {
         "value": "soxnewwork.homedns.org",
         "pulse": "SCKit Worm Installs Rogue ScreenConnect Clients and Session Cookie Relays Across Hundreds of Endpoints",
@@ -4901,135 +5065,317 @@
         ],
         "source": "alienvault_otx",
         "created": "2026-12-09T13:10:02"
-      },
-      {
-        "value": "qbhelp.gmceltd.com",
-        "pulse": "QuickBooks Tech Support Scam Hides an Account in QBO",
-        "tags": [
-          "chrome extension",
-          "tech support scam",
-          "quickbooks support manager",
-          "quickbooks online",
-          "phishing voice",
-          "persistent access",
-          "qb premium help",
-          "logmein rescue",
-          "intuitfilescanutil",
-          "hidden account",
-          "financial fraud"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-09T13:09:26"
-      },
-      {
-        "value": "gmeltd.com",
-        "pulse": "QuickBooks Tech Support Scam Hides an Account in QBO",
-        "tags": [
-          "chrome extension",
-          "tech support scam",
-          "quickbooks support manager",
-          "quickbooks online",
-          "phishing voice",
-          "persistent access",
-          "qb premium help",
-          "logmein rescue",
-          "intuitfilescanutil",
-          "hidden account",
-          "financial fraud"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-09T13:09:26"
-      },
-      {
-        "value": "qbpremiumsupports.com",
-        "pulse": "QuickBooks Tech Support Scam Hides an Account in QBO",
-        "tags": [
-          "chrome extension",
-          "tech support scam",
-          "quickbooks support manager",
-          "quickbooks online",
-          "phishing voice",
-          "persistent access",
-          "qb premium help",
-          "logmein rescue",
-          "intuitfilescanutil",
-          "hidden account",
-          "financial fraud"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-08T17:35:50"
-      },
-      {
-        "value": "gmeltdus.com",
-        "pulse": "QuickBooks Tech Support Scam Hides an Account in QBO",
-        "tags": [
-          "chrome extension",
-          "tech support scam",
-          "quickbooks support manager",
-          "quickbooks online",
-          "phishing voice",
-          "persistent access",
-          "qb premium help",
-          "logmein rescue",
-          "intuitfilescanutil",
-          "hidden account",
-          "financial fraud"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-08T17:35:50"
-      },
-      {
-        "value": "emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad.onion",
-        "pulse": "One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company",
-        "tags": [
-          "impacket",
-          "ransomware",
-          "kernel driver",
-          "chacha20",
-          "imperialis",
-          "corporate pivot",
-          "lateral movement",
-          "remcom",
-          "byovd",
-          "chisel",
-          "emperador",
-          "systemkiller"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-09T11:10:55"
-      },
-      {
-        "value": "7feffc3d6d4b50.app.lhr.life",
-        "pulse": "Two HashiCorp Bots Pushed Secret-Stealing Code to 12 Repositories",
-        "tags": [
-          "supply-chain",
-          "github-actions",
-          "hashicorp",
-          "automation-bot-compromise",
-          "credential-theft",
-          "secret-exfiltration",
-          "ci/cd"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-09T12:37:27"
-      },
-      {
-        "value": "196135808be492.app.lhr.life",
-        "pulse": "Two HashiCorp Bots Pushed Secret-Stealing Code to 12 Repositories",
-        "tags": [
-          "supply-chain",
-          "github-actions",
-          "hashicorp",
-          "automation-bot-compromise",
-          "credential-theft",
-          "secret-exfiltration",
-          "ci/cd"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-09T12:37:27"
       }
     ],
     "hashes": [
+      {
+        "value": "fb1a6235eb6bce8c9ec8cd8bb85f17c9c2bde8ecb45b7a243a30ceadf26654da",
+        "pulse": "PHP2Shell Exploitation on Check Point Gateway",
+        "tags": [
+          "gogo",
+          "privilege escalation",
+          "cve-2026-109618",
+          "wiper",
+          "cve-2026-123039",
+          "tsga",
+          "cve-2026-109619",
+          "webshell",
+          "gateway exploitation",
+          "php2shell",
+          "philikit",
+          "destroy_v6",
+          "tsproxy"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-12T14:13:06",
+        "hash_type": "sha256"
+      },
+      {
+        "value": "ee16e1695711b9d60c62925fcfb2fe1a29c18ae26565bc05410a14e16d2a39d7",
+        "pulse": "PHP2Shell Exploitation on Check Point Gateway",
+        "tags": [
+          "gogo",
+          "privilege escalation",
+          "cve-2026-109618",
+          "wiper",
+          "cve-2026-123039",
+          "tsga",
+          "cve-2026-109619",
+          "webshell",
+          "gateway exploitation",
+          "php2shell",
+          "philikit",
+          "destroy_v6",
+          "tsproxy"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-12T14:13:06",
+        "hash_type": "sha256"
+      },
+      {
+        "value": "edb3e92eb7bda7413a09edcc4b1ba3cbed4bcdf42808a8abce63b6e4c3fda2b3",
+        "pulse": "PHP2Shell Exploitation on Check Point Gateway",
+        "tags": [
+          "gogo",
+          "privilege escalation",
+          "cve-2026-109618",
+          "wiper",
+          "cve-2026-123039",
+          "tsga",
+          "cve-2026-109619",
+          "webshell",
+          "gateway exploitation",
+          "php2shell",
+          "philikit",
+          "destroy_v6",
+          "tsproxy"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-12T14:13:06",
+        "hash_type": "sha256"
+      },
+      {
+        "value": "d7549671c7189979f0624ec52dad9ea6a707d23146e3585ab8f8c4720eca0c63",
+        "pulse": "PHP2Shell Exploitation on Check Point Gateway",
+        "tags": [
+          "gogo",
+          "privilege escalation",
+          "cve-2026-109618",
+          "wiper",
+          "cve-2026-123039",
+          "tsga",
+          "cve-2026-109619",
+          "webshell",
+          "gateway exploitation",
+          "php2shell",
+          "philikit",
+          "destroy_v6",
+          "tsproxy"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-12T14:13:06",
+        "hash_type": "sha256"
+      },
+      {
+        "value": "c7d9477309fac6c638a1128442056a242de086996add8cb49cd6496c36003237",
+        "pulse": "PHP2Shell Exploitation on Check Point Gateway",
+        "tags": [
+          "gogo",
+          "privilege escalation",
+          "cve-2026-109618",
+          "wiper",
+          "cve-2026-123039",
+          "tsga",
+          "cve-2026-109619",
+          "webshell",
+          "gateway exploitation",
+          "php2shell",
+          "philikit",
+          "destroy_v6",
+          "tsproxy"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-12T14:13:06",
+        "hash_type": "sha256"
+      },
+      {
+        "value": "4171b521fa6441382aa2fa014a08e18ff9a6e0ab6096c9144072bf46b37a2ec8",
+        "pulse": "PHP2Shell Exploitation on Check Point Gateway",
+        "tags": [
+          "gogo",
+          "privilege escalation",
+          "cve-2026-109618",
+          "wiper",
+          "cve-2026-123039",
+          "tsga",
+          "cve-2026-109619",
+          "webshell",
+          "gateway exploitation",
+          "php2shell",
+          "philikit",
+          "destroy_v6",
+          "tsproxy"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-12T14:13:06",
+        "hash_type": "sha256"
+      },
+      {
+        "value": "3b51080a909023f7d484e2443740b572307ce0054eb9e32d98f0a06bfcd2db90",
+        "pulse": "PHP2Shell Exploitation on Check Point Gateway",
+        "tags": [
+          "gogo",
+          "privilege escalation",
+          "cve-2026-109618",
+          "wiper",
+          "cve-2026-123039",
+          "tsga",
+          "cve-2026-109619",
+          "webshell",
+          "gateway exploitation",
+          "php2shell",
+          "philikit",
+          "destroy_v6",
+          "tsproxy"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-12T14:13:06",
+        "hash_type": "sha256"
+      },
+      {
+        "value": "0522937c0c0337be54fe25493539e5f5f8ceb9742c980aaff1cfc9515f3a96f7",
+        "pulse": "PHP2Shell Exploitation on Check Point Gateway",
+        "tags": [
+          "gogo",
+          "privilege escalation",
+          "cve-2026-109618",
+          "wiper",
+          "cve-2026-123039",
+          "tsga",
+          "cve-2026-109619",
+          "webshell",
+          "gateway exploitation",
+          "php2shell",
+          "philikit",
+          "destroy_v6",
+          "tsproxy"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-12T14:13:06",
+        "hash_type": "sha256"
+      },
+      {
+        "value": "e3228b60dd55064e5d2783e067d424dab805692f",
+        "pulse": "PHP2Shell Exploitation on Check Point Gateway",
+        "tags": [
+          "gogo",
+          "privilege escalation",
+          "cve-2026-109618",
+          "wiper",
+          "cve-2026-123039",
+          "tsga",
+          "cve-2026-109619",
+          "webshell",
+          "gateway exploitation",
+          "php2shell",
+          "philikit",
+          "destroy_v6",
+          "tsproxy"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-12T14:13:06",
+        "hash_type": "sha1"
+      },
+      {
+        "value": "de69001c12fbbd1d71b3eb42e275f8a81588ada1",
+        "pulse": "PHP2Shell Exploitation on Check Point Gateway",
+        "tags": [
+          "gogo",
+          "privilege escalation",
+          "cve-2026-109618",
+          "wiper",
+          "cve-2026-123039",
+          "tsga",
+          "cve-2026-109619",
+          "webshell",
+          "gateway exploitation",
+          "php2shell",
+          "philikit",
+          "destroy_v6",
+          "tsproxy"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-12T14:13:06",
+        "hash_type": "sha1"
+      },
+      {
+        "value": "b5d94f1fb6efc99db03c8c071ede50516edc6c8c",
+        "pulse": "PHP2Shell Exploitation on Check Point Gateway",
+        "tags": [
+          "gogo",
+          "privilege escalation",
+          "cve-2026-109618",
+          "wiper",
+          "cve-2026-123039",
+          "tsga",
+          "cve-2026-109619",
+          "webshell",
+          "gateway exploitation",
+          "php2shell",
+          "philikit",
+          "destroy_v6",
+          "tsproxy"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-12T14:13:06",
+        "hash_type": "sha1"
+      },
+      {
+        "value": "6308ebeab6dd0226548ca4368ecedb04",
+        "pulse": "PHP2Shell Exploitation on Check Point Gateway",
+        "tags": [
+          "gogo",
+          "privilege escalation",
+          "cve-2026-109618",
+          "wiper",
+          "cve-2026-123039",
+          "tsga",
+          "cve-2026-109619",
+          "webshell",
+          "gateway exploitation",
+          "php2shell",
+          "philikit",
+          "destroy_v6",
+          "tsproxy"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-12T14:13:06",
+        "hash_type": "md5"
+      },
+      {
+        "value": "6306e2d796065e1cfc99874b83122a8b",
+        "pulse": "PHP2Shell Exploitation on Check Point Gateway",
+        "tags": [
+          "gogo",
+          "privilege escalation",
+          "cve-2026-109618",
+          "wiper",
+          "cve-2026-123039",
+          "tsga",
+          "cve-2026-109619",
+          "webshell",
+          "gateway exploitation",
+          "php2shell",
+          "philikit",
+          "destroy_v6",
+          "tsproxy"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-12T14:13:06",
+        "hash_type": "md5"
+      },
+      {
+        "value": "171963f84d616adff0bef268a0d9a195",
+        "pulse": "PHP2Shell Exploitation on Check Point Gateway",
+        "tags": [
+          "gogo",
+          "privilege escalation",
+          "cve-2026-109618",
+          "wiper",
+          "cve-2026-123039",
+          "tsga",
+          "cve-2026-109619",
+          "webshell",
+          "gateway exploitation",
+          "php2shell",
+          "philikit",
+          "destroy_v6",
+          "tsproxy"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-12T14:13:06",
+        "hash_type": "md5"
+      },
       {
         "value": "fad5dc8987df3206fdc50d0f4889bee06721d54a373bdc2f5545ba560562647e",
         "pulse": "How AI Revived a Stalled Attack on a U.S. Retailer",
@@ -20642,896 +20988,6 @@
         ],
         "source": "alienvault_otx",
         "created": "2026-12-08T12:15:27",
-        "hash_type": "md5"
-      },
-      {
-        "value": "fab4797ffcc5d7a06bec29298ebe41d2f0605375b0312d6a703e3f15a3b822af",
-        "pulse": "QuickBooks Tech Support Scam Hides an Account in QBO",
-        "tags": [
-          "chrome extension",
-          "tech support scam",
-          "quickbooks support manager",
-          "quickbooks online",
-          "phishing voice",
-          "persistent access",
-          "qb premium help",
-          "logmein rescue",
-          "intuitfilescanutil",
-          "hidden account",
-          "financial fraud"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-08T17:35:50",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "f862c8a65a5927e7e1f2b5886958d7f37e8e086c605013ad07dbdfb1b9d0d718",
-        "pulse": "QuickBooks Tech Support Scam Hides an Account in QBO",
-        "tags": [
-          "chrome extension",
-          "tech support scam",
-          "quickbooks support manager",
-          "quickbooks online",
-          "phishing voice",
-          "persistent access",
-          "qb premium help",
-          "logmein rescue",
-          "intuitfilescanutil",
-          "hidden account",
-          "financial fraud"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-08T17:35:50",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "d6ee32f302513eec72c656bd82dec65fd5beeff373cef3f827fc72c2dca8a596",
-        "pulse": "QuickBooks Tech Support Scam Hides an Account in QBO",
-        "tags": [
-          "chrome extension",
-          "tech support scam",
-          "quickbooks support manager",
-          "quickbooks online",
-          "phishing voice",
-          "persistent access",
-          "qb premium help",
-          "logmein rescue",
-          "intuitfilescanutil",
-          "hidden account",
-          "financial fraud"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-08T17:35:50",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "bb0fe17bd6987ec56309479cc1acd550ac5f83159f6a0596e35793ece4b18c4a",
-        "pulse": "QuickBooks Tech Support Scam Hides an Account in QBO",
-        "tags": [
-          "chrome extension",
-          "tech support scam",
-          "quickbooks support manager",
-          "quickbooks online",
-          "phishing voice",
-          "persistent access",
-          "qb premium help",
-          "logmein rescue",
-          "intuitfilescanutil",
-          "hidden account",
-          "financial fraud"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-08T17:35:50",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "b6388c1bf3a98aff4c58d1a9dff4030c49ba82be61d64b5113c075eebf3632a8",
-        "pulse": "QuickBooks Tech Support Scam Hides an Account in QBO",
-        "tags": [
-          "chrome extension",
-          "tech support scam",
-          "quickbooks support manager",
-          "quickbooks online",
-          "phishing voice",
-          "persistent access",
-          "qb premium help",
-          "logmein rescue",
-          "intuitfilescanutil",
-          "hidden account",
-          "financial fraud"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-08T17:35:50",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "82defebabd7f3d2fd18c6c90cbd7141302abc0118d1ca844f7d95729e958cf4d",
-        "pulse": "QuickBooks Tech Support Scam Hides an Account in QBO",
-        "tags": [
-          "chrome extension",
-          "tech support scam",
-          "quickbooks support manager",
-          "quickbooks online",
-          "phishing voice",
-          "persistent access",
-          "qb premium help",
-          "logmein rescue",
-          "intuitfilescanutil",
-          "hidden account",
-          "financial fraud"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-08T17:35:50",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "45c2031993c80d83727c8f9f2b4387e354adda84b94ae3c4d80e3ddc1b1065ac",
-        "pulse": "QuickBooks Tech Support Scam Hides an Account in QBO",
-        "tags": [
-          "chrome extension",
-          "tech support scam",
-          "quickbooks support manager",
-          "quickbooks online",
-          "phishing voice",
-          "persistent access",
-          "qb premium help",
-          "logmein rescue",
-          "intuitfilescanutil",
-          "hidden account",
-          "financial fraud"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-08T17:35:50",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "319b59afc903ab547516a6cd1e3ee65b258e1053d98395a82b19d3ef65c4edd4",
-        "pulse": "QuickBooks Tech Support Scam Hides an Account in QBO",
-        "tags": [
-          "chrome extension",
-          "tech support scam",
-          "quickbooks support manager",
-          "quickbooks online",
-          "phishing voice",
-          "persistent access",
-          "qb premium help",
-          "logmein rescue",
-          "intuitfilescanutil",
-          "hidden account",
-          "financial fraud"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-08T17:35:50",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "0bf642bd6feb5f4945760f91b6728f4f4435c0ad235d16b71ad5a08710dfe861",
-        "pulse": "QuickBooks Tech Support Scam Hides an Account in QBO",
-        "tags": [
-          "chrome extension",
-          "tech support scam",
-          "quickbooks support manager",
-          "quickbooks online",
-          "phishing voice",
-          "persistent access",
-          "qb premium help",
-          "logmein rescue",
-          "intuitfilescanutil",
-          "hidden account",
-          "financial fraud"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-08T17:35:50",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "da4351288ebf18eacf3774a22d017132fd3b6cf0",
-        "pulse": "QuickBooks Tech Support Scam Hides an Account in QBO",
-        "tags": [
-          "chrome extension",
-          "tech support scam",
-          "quickbooks support manager",
-          "quickbooks online",
-          "phishing voice",
-          "persistent access",
-          "qb premium help",
-          "logmein rescue",
-          "intuitfilescanutil",
-          "hidden account",
-          "financial fraud"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-08T17:35:50",
-        "hash_type": "sha1"
-      },
-      {
-        "value": "c8f9fd413909ff7c3760d57deb20465eed8819e8",
-        "pulse": "QuickBooks Tech Support Scam Hides an Account in QBO",
-        "tags": [
-          "chrome extension",
-          "tech support scam",
-          "quickbooks support manager",
-          "quickbooks online",
-          "phishing voice",
-          "persistent access",
-          "qb premium help",
-          "logmein rescue",
-          "intuitfilescanutil",
-          "hidden account",
-          "financial fraud"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-08T17:35:50",
-        "hash_type": "sha1"
-      },
-      {
-        "value": "01d1567b6bdf2f5a85b98fa065ffb0b849bfa3d7",
-        "pulse": "QuickBooks Tech Support Scam Hides an Account in QBO",
-        "tags": [
-          "chrome extension",
-          "tech support scam",
-          "quickbooks support manager",
-          "quickbooks online",
-          "phishing voice",
-          "persistent access",
-          "qb premium help",
-          "logmein rescue",
-          "intuitfilescanutil",
-          "hidden account",
-          "financial fraud"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-08T17:35:50",
-        "hash_type": "sha1"
-      },
-      {
-        "value": "e9bfe048ca30b8815eca258546bd64a9",
-        "pulse": "QuickBooks Tech Support Scam Hides an Account in QBO",
-        "tags": [
-          "chrome extension",
-          "tech support scam",
-          "quickbooks support manager",
-          "quickbooks online",
-          "phishing voice",
-          "persistent access",
-          "qb premium help",
-          "logmein rescue",
-          "intuitfilescanutil",
-          "hidden account",
-          "financial fraud"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-08T17:35:50",
-        "hash_type": "md5"
-      },
-      {
-        "value": "f9f16a36f2c13b6764aaee0ce8b71fdfd7f277f1501cdaddc729493dafe2fb1f",
-        "pulse": "One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company",
-        "tags": [
-          "impacket",
-          "ransomware",
-          "kernel driver",
-          "chacha20",
-          "imperialis",
-          "corporate pivot",
-          "lateral movement",
-          "remcom",
-          "byovd",
-          "chisel",
-          "emperador",
-          "systemkiller"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-09T11:10:55",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "f854c1ff1d5054cb776f868fd7bde05ea1ae9cbc172d47692a2c29bd4cc45ade",
-        "pulse": "One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company",
-        "tags": [
-          "impacket",
-          "ransomware",
-          "kernel driver",
-          "chacha20",
-          "imperialis",
-          "corporate pivot",
-          "lateral movement",
-          "remcom",
-          "byovd",
-          "chisel",
-          "emperador",
-          "systemkiller"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-09T11:10:55",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "f08ebe99b6231af171634a818528d5c5a5ea905168b0a9abfed45d11076ba5c5",
-        "pulse": "One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company",
-        "tags": [
-          "impacket",
-          "ransomware",
-          "kernel driver",
-          "chacha20",
-          "imperialis",
-          "corporate pivot",
-          "lateral movement",
-          "remcom",
-          "byovd",
-          "chisel",
-          "emperador",
-          "systemkiller"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-09T11:10:55",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "e7ab5096638ae37fd4aff9fd88246545dc0114c2cfe196315cad697ab266f209",
-        "pulse": "One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company",
-        "tags": [
-          "impacket",
-          "ransomware",
-          "kernel driver",
-          "chacha20",
-          "imperialis",
-          "corporate pivot",
-          "lateral movement",
-          "remcom",
-          "byovd",
-          "chisel",
-          "emperador",
-          "systemkiller"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-09T11:10:55",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "e788f829b1a0141a488afb5f82b94f13035623609ca3b83f0c6985919cd9e83b",
-        "pulse": "One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company",
-        "tags": [
-          "impacket",
-          "ransomware",
-          "kernel driver",
-          "chacha20",
-          "imperialis",
-          "corporate pivot",
-          "lateral movement",
-          "remcom",
-          "byovd",
-          "chisel",
-          "emperador",
-          "systemkiller"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-09T11:10:55",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "e548f29d613f1122e3825f9c7df1b9d737ba8762b1601b4cd87712dc7e50174b",
-        "pulse": "One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company",
-        "tags": [
-          "impacket",
-          "ransomware",
-          "kernel driver",
-          "chacha20",
-          "imperialis",
-          "corporate pivot",
-          "lateral movement",
-          "remcom",
-          "byovd",
-          "chisel",
-          "emperador",
-          "systemkiller"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-09T11:10:55",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "d5764d24e78914ab2a9db6b24e323342d0b37998f43add1a9e49b00992b0d645",
-        "pulse": "One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company",
-        "tags": [
-          "impacket",
-          "ransomware",
-          "kernel driver",
-          "chacha20",
-          "imperialis",
-          "corporate pivot",
-          "lateral movement",
-          "remcom",
-          "byovd",
-          "chisel",
-          "emperador",
-          "systemkiller"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-09T11:10:55",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "d336264a61c9931a4309b195b7c438884b3bdb367387ccd9970eb2b8760eda29",
-        "pulse": "One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company",
-        "tags": [
-          "impacket",
-          "ransomware",
-          "kernel driver",
-          "chacha20",
-          "imperialis",
-          "corporate pivot",
-          "lateral movement",
-          "remcom",
-          "byovd",
-          "chisel",
-          "emperador",
-          "systemkiller"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-09T11:10:55",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "d26e18cff41a2da66930608ff32af38d32ec9a394e5c26c453167b2a74d7be57",
-        "pulse": "One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company",
-        "tags": [
-          "impacket",
-          "ransomware",
-          "kernel driver",
-          "chacha20",
-          "imperialis",
-          "corporate pivot",
-          "lateral movement",
-          "remcom",
-          "byovd",
-          "chisel",
-          "emperador",
-          "systemkiller"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-09T11:10:55",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "bda90aee9f42ba50180dba54da51ca2ef626827c04098b327dbfd0f7ef9a1499",
-        "pulse": "One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company",
-        "tags": [
-          "impacket",
-          "ransomware",
-          "kernel driver",
-          "chacha20",
-          "imperialis",
-          "corporate pivot",
-          "lateral movement",
-          "remcom",
-          "byovd",
-          "chisel",
-          "emperador",
-          "systemkiller"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-09T11:10:55",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "a721db30b9d6df796aa3249aca6e0990da66d9b9da93b8d04c1e6621ec6a68f3",
-        "pulse": "One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company",
-        "tags": [
-          "impacket",
-          "ransomware",
-          "kernel driver",
-          "chacha20",
-          "imperialis",
-          "corporate pivot",
-          "lateral movement",
-          "remcom",
-          "byovd",
-          "chisel",
-          "emperador",
-          "systemkiller"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-09T11:10:55",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "a31004863e9a8bcf57cdf3a9a235053b23a4698969554f423715a96d99e1312c",
-        "pulse": "One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company",
-        "tags": [
-          "impacket",
-          "ransomware",
-          "kernel driver",
-          "chacha20",
-          "imperialis",
-          "corporate pivot",
-          "lateral movement",
-          "remcom",
-          "byovd",
-          "chisel",
-          "emperador",
-          "systemkiller"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-09T11:10:55",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "a1af2240f36f98a03ae1a0640dda065053145f16f74f75bc37d6927f33d5bea7",
-        "pulse": "One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company",
-        "tags": [
-          "impacket",
-          "ransomware",
-          "kernel driver",
-          "chacha20",
-          "imperialis",
-          "corporate pivot",
-          "lateral movement",
-          "remcom",
-          "byovd",
-          "chisel",
-          "emperador",
-          "systemkiller"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-09T11:10:55",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "9cd466213a2b2e34bc2383376513c029214564965d4a5697aac73a7c7b2c87e5",
-        "pulse": "One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company",
-        "tags": [
-          "impacket",
-          "ransomware",
-          "kernel driver",
-          "chacha20",
-          "imperialis",
-          "corporate pivot",
-          "lateral movement",
-          "remcom",
-          "byovd",
-          "chisel",
-          "emperador",
-          "systemkiller"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-09T11:10:55",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "91fe3f9a08edccae401f318bdfcca90b1307cd72b9652ba2f925af786c0e1ed6",
-        "pulse": "One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company",
-        "tags": [
-          "impacket",
-          "ransomware",
-          "kernel driver",
-          "chacha20",
-          "imperialis",
-          "corporate pivot",
-          "lateral movement",
-          "remcom",
-          "byovd",
-          "chisel",
-          "emperador",
-          "systemkiller"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-09T11:10:55",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "863efda421830bdbead4d1ca075a81a1b7f7a2aca4b66cac4fa56631c6859402",
-        "pulse": "One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company",
-        "tags": [
-          "impacket",
-          "ransomware",
-          "kernel driver",
-          "chacha20",
-          "imperialis",
-          "corporate pivot",
-          "lateral movement",
-          "remcom",
-          "byovd",
-          "chisel",
-          "emperador",
-          "systemkiller"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-09T11:10:55",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "86270d5238e50291a0d7eee02f8b0ca7d5f46acb12e19193276fbe84be3835e0",
-        "pulse": "One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company",
-        "tags": [
-          "impacket",
-          "ransomware",
-          "kernel driver",
-          "chacha20",
-          "imperialis",
-          "corporate pivot",
-          "lateral movement",
-          "remcom",
-          "byovd",
-          "chisel",
-          "emperador",
-          "systemkiller"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-09T11:10:55",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "697ee40f82162ad7564b783b448d5a5dfcc15831de33cddd259a06b87486e37e",
-        "pulse": "One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company",
-        "tags": [
-          "impacket",
-          "ransomware",
-          "kernel driver",
-          "chacha20",
-          "imperialis",
-          "corporate pivot",
-          "lateral movement",
-          "remcom",
-          "byovd",
-          "chisel",
-          "emperador",
-          "systemkiller"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-09T11:10:55",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "67efd370b6507d86faccc5dc1e7cae5a292c0bd9d233d057270ab42d1eebd834",
-        "pulse": "One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company",
-        "tags": [
-          "impacket",
-          "ransomware",
-          "kernel driver",
-          "chacha20",
-          "imperialis",
-          "corporate pivot",
-          "lateral movement",
-          "remcom",
-          "byovd",
-          "chisel",
-          "emperador",
-          "systemkiller"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-09T11:10:55",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "65ec3a21ec039f2c9bf6593eebf4332549650fb53c00281d9629ec3bf706c445",
-        "pulse": "One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company",
-        "tags": [
-          "impacket",
-          "ransomware",
-          "kernel driver",
-          "chacha20",
-          "imperialis",
-          "corporate pivot",
-          "lateral movement",
-          "remcom",
-          "byovd",
-          "chisel",
-          "emperador",
-          "systemkiller"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-09T11:10:55",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "46e1dbba4a2fecc48c5f9208b7af92fb37f5fa2f15a81a82c10b2ea79c838c09",
-        "pulse": "One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company",
-        "tags": [
-          "impacket",
-          "ransomware",
-          "kernel driver",
-          "chacha20",
-          "imperialis",
-          "corporate pivot",
-          "lateral movement",
-          "remcom",
-          "byovd",
-          "chisel",
-          "emperador",
-          "systemkiller"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-09T11:10:55",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "3ff95641a592d3e22361b6ebf3961eb05003dc1405429c2f35fe9c2c576665aa",
-        "pulse": "One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company",
-        "tags": [
-          "impacket",
-          "ransomware",
-          "kernel driver",
-          "chacha20",
-          "imperialis",
-          "corporate pivot",
-          "lateral movement",
-          "remcom",
-          "byovd",
-          "chisel",
-          "emperador",
-          "systemkiller"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-09T11:10:55",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "3c52d148996a9e666b1906fbb85f7d4690aae8126c1af9d012f56ecb53e90522",
-        "pulse": "One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company",
-        "tags": [
-          "impacket",
-          "ransomware",
-          "kernel driver",
-          "chacha20",
-          "imperialis",
-          "corporate pivot",
-          "lateral movement",
-          "remcom",
-          "byovd",
-          "chisel",
-          "emperador",
-          "systemkiller"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-09T11:10:55",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "347af99d39406f413365f48e25040a46c6df2da6cba7374b87de9450d2fdd704",
-        "pulse": "One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company",
-        "tags": [
-          "impacket",
-          "ransomware",
-          "kernel driver",
-          "chacha20",
-          "imperialis",
-          "corporate pivot",
-          "lateral movement",
-          "remcom",
-          "byovd",
-          "chisel",
-          "emperador",
-          "systemkiller"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-09T11:10:55",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "224855163fdea724362aa6662ae326219e8259966f2cc7e505441d5c6132992e",
-        "pulse": "One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company",
-        "tags": [
-          "impacket",
-          "ransomware",
-          "kernel driver",
-          "chacha20",
-          "imperialis",
-          "corporate pivot",
-          "lateral movement",
-          "remcom",
-          "byovd",
-          "chisel",
-          "emperador",
-          "systemkiller"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-09T11:10:55",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "181485298c81ea3f7ae87bb6ed21cb7332095ec61f0564d87c898afaf6ebed30",
-        "pulse": "One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company",
-        "tags": [
-          "impacket",
-          "ransomware",
-          "kernel driver",
-          "chacha20",
-          "imperialis",
-          "corporate pivot",
-          "lateral movement",
-          "remcom",
-          "byovd",
-          "chisel",
-          "emperador",
-          "systemkiller"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-09T11:10:55",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "09077c552fa94b02c9396b9a2fefa4b8051688b8c6e7b1c22e3ffebd61451444",
-        "pulse": "One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company",
-        "tags": [
-          "impacket",
-          "ransomware",
-          "kernel driver",
-          "chacha20",
-          "imperialis",
-          "corporate pivot",
-          "lateral movement",
-          "remcom",
-          "byovd",
-          "chisel",
-          "emperador",
-          "systemkiller"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-09T11:10:55",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "0341ea3547026e11c08588cb4b9b6dc9169addc68a593ade7beba57c8a6d9d96",
-        "pulse": "One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company",
-        "tags": [
-          "impacket",
-          "ransomware",
-          "kernel driver",
-          "chacha20",
-          "imperialis",
-          "corporate pivot",
-          "lateral movement",
-          "remcom",
-          "byovd",
-          "chisel",
-          "emperador",
-          "systemkiller"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-09T11:10:55",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "c787636df481e1075db49c96d696de8dc6198e26",
-        "pulse": "One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company",
-        "tags": [
-          "impacket",
-          "ransomware",
-          "kernel driver",
-          "chacha20",
-          "imperialis",
-          "corporate pivot",
-          "lateral movement",
-          "remcom",
-          "byovd",
-          "chisel",
-          "emperador",
-          "systemkiller"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-09T11:10:55",
-        "hash_type": "sha1"
-      },
-      {
-        "value": "f26c3cd4209492b699131d29b76d941a",
-        "pulse": "One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company",
-        "tags": [
-          "impacket",
-          "ransomware",
-          "kernel driver",
-          "chacha20",
-          "imperialis",
-          "corporate pivot",
-          "lateral movement",
-          "remcom",
-          "byovd",
-          "chisel",
-          "emperador",
-          "systemkiller"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-09T11:10:55",
         "hash_type": "md5"
       }
     ]
