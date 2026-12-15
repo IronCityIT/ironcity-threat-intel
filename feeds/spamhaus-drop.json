@@ -1,7 +1,7 @@
 {
   "source": "spamhaus",
-  "updated": "2026-12-14T23:39:33.129431",
-  "count": 1846,
+  "updated": "2026-12-15T17:12:55.715414",
+  "count": 1844,
   "data": [
     {
       "cidr": "1.10.16.0/20",
@@ -468,13 +468,6 @@
     {
       "cidr": "31.43.185.0/24",
       "reference": "SBL699431",
-      "feed": "drop",
-      "source": "spamhaus",
-      "threat_type": "spam_botnet"
-    },
-    {
-      "cidr": "31.56.19.0/24",
-      "reference": "SBL700257",
       "feed": "drop",
       "source": "spamhaus",
       "threat_type": "spam_botnet"
@@ -6341,13 +6334,6 @@
     {
       "cidr": "168.151.148.0/22",
       "reference": "SBL477410",
-      "feed": "drop",
-      "source": "spamhaus",
-      "threat_type": "spam_botnet"
-    },
-    {
-      "cidr": "168.151.152.0/22",
-      "reference": "SBL477411",
       "feed": "drop",
       "source": "spamhaus",
       "threat_type": "spam_botnet"
