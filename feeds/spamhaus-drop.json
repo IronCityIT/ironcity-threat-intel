@@ -1,7 +1,7 @@
 {
   "source": "spamhaus",
-  "updated": "2026-12-17T11:58:18.430641",
-  "count": 1845,
+  "updated": "2026-12-17T17:34:58.275277",
+  "count": 1851,
   "data": [
     {
       "cidr": "1.10.16.0/20",
@@ -167,6 +167,20 @@
     {
       "cidr": "5.231.63.0/24",
       "reference": "SBL699034",
+      "feed": "drop",
+      "source": "spamhaus",
+      "threat_type": "spam_botnet"
+    },
+    {
+      "cidr": "9.247.19.0/24",
+      "reference": "SBL701845",
+      "feed": "drop",
+      "source": "spamhaus",
+      "threat_type": "spam_botnet"
+    },
+    {
+      "cidr": "9.247.26.0/24",
+      "reference": "SBL701846",
       "feed": "drop",
       "source": "spamhaus",
       "threat_type": "spam_botnet"
@@ -1894,6 +1908,13 @@
       "threat_type": "spam_botnet"
     },
     {
+      "cidr": "66.6.59.0/24",
+      "reference": "SBL700854",
+      "feed": "drop",
+      "source": "spamhaus",
+      "threat_type": "spam_botnet"
+    },
+    {
       "cidr": "66.198.225.0/24",
       "reference": "SBL697038",
       "feed": "drop",
@@ -2281,6 +2302,13 @@
     {
       "cidr": "85.158.149.0/24",
       "reference": "SBL619050",
+      "feed": "drop",
+      "source": "spamhaus",
+      "threat_type": "spam_botnet"
+    },
+    {
+      "cidr": "85.193.68.0/23",
+      "reference": "SBL701838",
       "feed": "drop",
       "source": "spamhaus",
       "threat_type": "spam_botnet"
@@ -7151,6 +7179,13 @@
       "threat_type": "spam_botnet"
     },
     {
+      "cidr": "185.202.103.0/24",
+      "reference": "SBL701861",
+      "feed": "drop",
+      "source": "spamhaus",
+      "threat_type": "spam_botnet"
+    },
+    {
       "cidr": "185.212.240.0/22",
       "reference": "SBL635928",
       "feed": "drop",
@@ -8189,6 +8224,13 @@
     {
       "cidr": "194.41.60.0/23",
       "reference": "SBL493702",
+      "feed": "drop",
+      "source": "spamhaus",
+      "threat_type": "spam_botnet"
+    },
+    {
+      "cidr": "194.60.248.0/24",
+      "reference": "SBL701839",
       "feed": "drop",
       "source": "spamhaus",
       "threat_type": "spam_botnet"
