@@ -1,9 +1,10 @@
 name: Emergency Wazuh cold backup to Backblaze
 
+# Manual only. This job stops every SIEM service on Sentinel for up to 6 hours.
+# It used to also fire on any push that touched this file, which was how the
+# one-shot 2026-10-17 run was launched -- and meant any later edit (even an
+# action pin bump) would silently re-run a production cold backup.
 on:
-  push:
-    paths:
-      - ".github/workflows/emergency-wazuh-backup.yml"
   workflow_dispatch:
 
 permissions:
@@ -138,7 +139,7 @@ jobs:
 
       - name: Upload receipt
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: emergency-wazuh-backup-receipt
           path: emergency-backup-receipt.log
