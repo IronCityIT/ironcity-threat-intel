@@ -115,9 +115,11 @@ def merge_malicious_hashes():
     data = load_json('urlhaus-malware.json')
     if data:
         for item in data.get('data', {}).get('payloads', []):
+            # Bound before both branches: an md5-only payload used to hit an
+            # unbound (or the previous item's) `sig`.
+            sig = item.get('signature', 'unknown')
             sha256 = item.get('sha256')
             if sha256:
-                sig = item.get('signature', 'unknown')
                 all_hashes[sha256.lower()] = f"malware|urlhaus|signature:{sig}|type:{item.get('file_type', 'unknown')}"
             
             md5 = item.get('md5')

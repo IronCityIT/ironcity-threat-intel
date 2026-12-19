@@ -23,28 +23,43 @@ jobs:
       - name: Install dependencies
         run: pip install requests pyyaml
 
+      # Each collector leaves its last good feed file in place and exits non-zero
+      # when its source fails. continue-on-error lets the other sources still
+      # refresh; "Fail if any collector failed" below turns the job red.
       - name: Collect AbuseIPDB
+        id: abuseipdb
+        continue-on-error: true
         env:
           ABUSEIPDB_KEY: ${{ secrets.ABUSEIPDB_KEY }}
         run: python scripts/collect_abuseipdb.py
 
       - name: Collect AlienVault
+        id: alienvault
+        continue-on-error: true
         env:
           ALIENVAULT_KEY: ${{ secrets.ALIENVAULT_KEY }}
         run: python scripts/collect_alienvault.py
 
       - name: Collect GreyNoise
+        id: greynoise
+        continue-on-error: true
         env:
           GREYNOISE_KEY: ${{ secrets.GREYNOISE_KEY }}
         run: python scripts/collect_greynoise.py
 
       - name: Collect Spamhaus
+        id: spamhaus
+        continue-on-error: true
         run: python scripts/collect_spamhaus.py
 
       - name: Collect URLhaus
+        id: urlhaus
+        continue-on-error: true
         run: python scripts/collect_urlhaus.py
 
       - name: Collect Feodo
+        id: feodo
+        continue-on-error: true
         run: python scripts/collect_feodo.py
 
       - name: Merge feeds
@@ -57,3 +72,28 @@ jobs:
           git add feeds/
           git diff --staged --quiet || git commit -m "Update threat intel feeds $(date -u +%Y-%m-%d)"
           git push
+
+      # With continue-on-error a failed step's `conclusion` is success, but its
+      # `outcome` is still failure, so this is where a dead source goes red.
+      - name: Fail if any collector failed
+        if: always()
+        env:
+          ABUSEIPDB: ${{ steps.abuseipdb.outcome }}
+          ALIENVAULT: ${{ steps.alienvault.outcome }}
+          GREYNOISE: ${{ steps.greynoise.outcome }}
+          SPAMHAUS: ${{ steps.spamhaus.outcome }}
+          URLHAUS: ${{ steps.urlhaus.outcome }}
+          FEODO: ${{ steps.feodo.outcome }}
+        run: |
+          failed=""
+          [ "$ABUSEIPDB" = success ] || failed="$failed abuseipdb($ABUSEIPDB)"
+          [ "$ALIENVAULT" = success ] || failed="$failed alienvault($ALIENVAULT)"
+          [ "$GREYNOISE" = success ] || failed="$failed greynoise($GREYNOISE)"
+          [ "$SPAMHAUS" = success ] || failed="$failed spamhaus($SPAMHAUS)"
+          [ "$URLHAUS" = success ] || failed="$failed urlhaus($URLHAUS)"
+          [ "$FEODO" = success ] || failed="$failed feodo($FEODO)"
+          if [ -n "$failed" ]; then
+            echo "::error::collector(s) failed, previous feed file kept:$failed"
+            exit 1
+          fi
+          echo "all collectors succeeded"
