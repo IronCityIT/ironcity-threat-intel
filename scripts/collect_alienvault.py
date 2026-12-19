@@ -5,6 +5,7 @@ Free tier: Unlimited (be nice, don't hammer)
 """
 
 import os
+import sys
 import json
 import requests
 from datetime import datetime, timedelta
@@ -14,10 +15,6 @@ OUTPUT_FILE = 'feeds/alienvault-indicators.json'
 
 def collect_pulses():
     """Get recent pulses with IOCs"""
-    
-    if not API_KEY:
-        print("WARNING: ALIENVAULT_KEY not set, skipping...")
-        return {'ips': [], 'domains': [], 'hashes': []}
     
     headers = {'X-OTX-API-KEY': API_KEY}
     
@@ -29,41 +26,36 @@ def collect_pulses():
     domains = []
     hashes = []
     
-    try:
-        response = requests.get(url, headers=headers, timeout=30)
-        response.raise_for_status()
-        data = response.json()
-        
-        for pulse in data.get('results', []):
-            pulse_name = pulse.get('name', 'Unknown')
-            pulse_tags = pulse.get('tags', [])
-            
-            for indicator in pulse.get('indicators', []):
-                ioc_type = indicator.get('type')
-                ioc_value = indicator.get('indicator')
-                
-                entry = {
-                    'value': ioc_value,
-                    'pulse': pulse_name,
-                    'tags': pulse_tags,
-                    'source': 'alienvault_otx',
-                    'created': indicator.get('created')
-                }
-                
-                if ioc_type == 'IPv4':
-                    ips.append(entry)
-                elif ioc_type in ['domain', 'hostname']:
-                    domains.append(entry)
-                elif ioc_type in ['FileHash-MD5', 'FileHash-SHA1', 'FileHash-SHA256']:
-                    entry['hash_type'] = ioc_type.replace('FileHash-', '').lower()
-                    hashes.append(entry)
-        
-        print(f"Collected from AlienVault: {len(ips)} IPs, {len(domains)} domains, {len(hashes)} hashes")
-        return {'ips': ips, 'domains': domains, 'hashes': hashes}
-        
-    except Exception as e:
-        print(f"ERROR collecting AlienVault: {e}")
-        return {'ips': [], 'domains': [], 'hashes': []}
+    response = requests.get(url, headers=headers, timeout=30)
+    response.raise_for_status()
+    data = response.json()
+
+    for pulse in data.get('results', []):
+        pulse_name = pulse.get('name', 'Unknown')
+        pulse_tags = pulse.get('tags', [])
+
+        for indicator in pulse.get('indicators', []):
+            ioc_type = indicator.get('type')
+            ioc_value = indicator.get('indicator')
+
+            entry = {
+                'value': ioc_value,
+                'pulse': pulse_name,
+                'tags': pulse_tags,
+                'source': 'alienvault_otx',
+                'created': indicator.get('created')
+            }
+
+            if ioc_type == 'IPv4':
+                ips.append(entry)
+            elif ioc_type in ['domain', 'hostname']:
+                domains.append(entry)
+            elif ioc_type in ['FileHash-MD5', 'FileHash-SHA1', 'FileHash-SHA256']:
+                entry['hash_type'] = ioc_type.replace('FileHash-', '').lower()
+                hashes.append(entry)
+
+    print(f"Collected from AlienVault: {len(ips)} IPs, {len(domains)} domains, {len(hashes)} hashes")
+    return {'ips': ips, 'domains': domains, 'hashes': hashes}
 
 def save_feeds(data):
     """Save to JSON file"""
@@ -83,6 +75,18 @@ def save_feeds(data):
     
     print(f"Saved to {OUTPUT_FILE}")
 
-if __name__ == '__main__':
-    indicators = collect_pulses()
+def main():
+    if not API_KEY:
+        # Known configuration state, not a fetch failure: keep the old file.
+        print("WARNING: ALIENVAULT_KEY not set, skipping...")
+        return 0
+    try:
+        indicators = collect_pulses()
+    except Exception as e:
+        print(f"ERROR alienvault: {type(e).__name__}: {' '.join(str(e).split())}", file=sys.stderr)
+        return 1
     save_feeds(indicators)
+    return 0
+
+if __name__ == '__main__':
+    sys.exit(main())
