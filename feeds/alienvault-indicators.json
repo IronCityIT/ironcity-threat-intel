@@ -1,10 +1,10 @@
 {
   "source": "alienvault_otx",
-  "updated": "2026-12-19T02:50:17.912147",
+  "updated": "2026-12-19T11:06:57.593963",
   "counts": {
-    "ips": 109,
-    "domains": 349,
-    "hashes": 729
+    "ips": 106,
+    "domains": 351,
+    "hashes": 701
   },
   "data": {
     "ips": [
@@ -1807,57 +1807,79 @@
         ],
         "source": "alienvault_otx",
         "created": "2026-12-16T09:35:17"
-      },
-      {
-        "value": "188.166.79.240",
-        "pulse": "The True NemesIIS - Tracking Post-Exploitation Activity in CVE-2026-142748",
-        "tags": [
-          "GodPotato",
-          "SorryRansomware",
-          "DCOMPotato",
-          "MinerMonitor",
-          "GhostScript",
-          "NemesIIS",
-          "CVE-2026-142748",
-          "reverseshell"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T09:04:02"
-      },
-      {
-        "value": "198.211.104.54",
-        "pulse": "The True NemesIIS - Tracking Post-Exploitation Activity in CVE-2026-142748",
-        "tags": [
-          "GodPotato",
-          "SorryRansomware",
-          "DCOMPotato",
-          "MinerMonitor",
-          "GhostScript",
-          "NemesIIS",
-          "CVE-2026-142748",
-          "reverseshell"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T09:04:02"
-      },
-      {
-        "value": "45.77.21.127",
-        "pulse": "The True NemesIIS - Tracking Post-Exploitation Activity in CVE-2026-142748",
-        "tags": [
-          "GodPotato",
-          "SorryRansomware",
-          "DCOMPotato",
-          "MinerMonitor",
-          "GhostScript",
-          "NemesIIS",
-          "CVE-2026-142748",
-          "reverseshell"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T09:04:02"
       }
     ],
     "domains": [
+      {
+        "value": "part1.simplexengg.in",
+        "pulse": "Eclipse Ransomware Group: Victims, Leak Site, TTPs & IOCs",
+        "tags": [
+          "privilege escalation",
+          "nightmare eclipse",
+          "enterprise networks",
+          "zero-day exploitation",
+          "cve-2026-50656",
+          "windows targeting",
+          "chaotic eclipse",
+          "eclipse",
+          "vpn gateway compromise"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-19T08:26:03"
+      },
+      {
+        "value": "part02.simplexengg.in",
+        "pulse": "Eclipse Ransomware Group: Victims, Leak Site, TTPs & IOCs",
+        "tags": [
+          "privilege escalation",
+          "nightmare eclipse",
+          "enterprise networks",
+          "zero-day exploitation",
+          "cve-2026-50656",
+          "windows targeting",
+          "chaotic eclipse",
+          "eclipse",
+          "vpn gateway compromise"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-19T08:26:03"
+      },
+      {
+        "value": "s3.buckets.ninja",
+        "pulse": "PHP2Shell Exploited by AI Agents from Day One: Inside a Credential-Harvesting Campaign",
+        "tags": [
+          "cloud credential theft",
+          "php2shell",
+          "deepseek",
+          "webshell persistence",
+          "initial access broker",
+          "automated exploitation",
+          "credential harvesting",
+          "cve-2026-109619",
+          "cve-2026-109618",
+          "ai-assisted exploitation"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-19T08:23:43"
+      },
+      {
+        "value": "fedora-42.servers.guru",
+        "pulse": "PHP2Shell Exploited by AI Agents from Day One: Inside a Credential-Harvesting Campaign",
+        "tags": [
+          "cloud credential theft",
+          "php2shell",
+          "deepseek",
+          "webshell persistence",
+          "initial access broker",
+          "automated exploitation",
+          "credential harvesting",
+          "cve-2026-109619",
+          "cve-2026-109618",
+          "ai-assisted exploitation"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-19T08:23:43"
+      },
       {
         "value": "cloubflare.top",
         "pulse": "ROMULUS Campaign: CNCMachineRMS RAT Analysis",
@@ -8007,41 +8029,592 @@
         ],
         "source": "alienvault_otx",
         "created": "2026-12-16T08:31:53"
-      },
-      {
-        "value": "microsoftupdateonline.com",
-        "pulse": "The True NemesIIS - Tracking Post-Exploitation Activity in CVE-2026-142748",
-        "tags": [
-          "GodPotato",
-          "SorryRansomware",
-          "DCOMPotato",
-          "MinerMonitor",
-          "GhostScript",
-          "NemesIIS",
-          "CVE-2026-142748",
-          "reverseshell"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T09:04:02"
-      },
-      {
-        "value": "proxy2.plexmex1bcd.tech",
-        "pulse": "The True NemesIIS - Tracking Post-Exploitation Activity in CVE-2026-142748",
-        "tags": [
-          "GodPotato",
-          "SorryRansomware",
-          "DCOMPotato",
-          "MinerMonitor",
-          "GhostScript",
-          "NemesIIS",
-          "CVE-2026-142748",
-          "reverseshell"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T09:04:02"
       }
     ],
     "hashes": [
+      {
+        "value": "90b7b711f56f00a1fa08a7a29f2cd8602b8aa1a0d78986dbfc9f64e38ac6cecd",
+        "pulse": "Eclipse Ransomware Group: Victims, Leak Site, TTPs & IOCs",
+        "tags": [
+          "privilege escalation",
+          "nightmare eclipse",
+          "enterprise networks",
+          "zero-day exploitation",
+          "cve-2026-50656",
+          "windows targeting",
+          "chaotic eclipse",
+          "eclipse",
+          "vpn gateway compromise"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-19T10:18:37",
+        "hash_type": "sha256"
+      },
+      {
+        "value": "7f85522cb5f554c82df4a37937f2362c3e28af554ab8bfda7436ac968b1b806b",
+        "pulse": "Eclipse Ransomware Group: Victims, Leak Site, TTPs & IOCs",
+        "tags": [
+          "privilege escalation",
+          "nightmare eclipse",
+          "enterprise networks",
+          "zero-day exploitation",
+          "cve-2026-50656",
+          "windows targeting",
+          "chaotic eclipse",
+          "eclipse",
+          "vpn gateway compromise"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-19T10:18:37",
+        "hash_type": "sha256"
+      },
+      {
+        "value": "670ff0f67f140db35e65b5a61ac504fa8975df6048cf15795a6a7dbe580636bb",
+        "pulse": "Eclipse Ransomware Group: Victims, Leak Site, TTPs & IOCs",
+        "tags": [
+          "privilege escalation",
+          "nightmare eclipse",
+          "enterprise networks",
+          "zero-day exploitation",
+          "cve-2026-50656",
+          "windows targeting",
+          "chaotic eclipse",
+          "eclipse",
+          "vpn gateway compromise"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-19T10:18:37",
+        "hash_type": "sha256"
+      },
+      {
+        "value": "00013809cf8a048e9e581f98b9112ed77d6ccac5fde7a81ea9c9005917086cd7",
+        "pulse": "Eclipse Ransomware Group: Victims, Leak Site, TTPs & IOCs",
+        "tags": [
+          "privilege escalation",
+          "nightmare eclipse",
+          "enterprise networks",
+          "zero-day exploitation",
+          "cve-2026-50656",
+          "windows targeting",
+          "chaotic eclipse",
+          "eclipse",
+          "vpn gateway compromise"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-19T10:18:37",
+        "hash_type": "sha256"
+      },
+      {
+        "value": "0000aaa9b429aa46510c07d424aa4626a1e961c6716b9da489fe7a7f9045caaa",
+        "pulse": "Eclipse Ransomware Group: Victims, Leak Site, TTPs & IOCs",
+        "tags": [
+          "privilege escalation",
+          "nightmare eclipse",
+          "enterprise networks",
+          "zero-day exploitation",
+          "cve-2026-50656",
+          "windows targeting",
+          "chaotic eclipse",
+          "eclipse",
+          "vpn gateway compromise"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-19T10:18:37",
+        "hash_type": "sha256"
+      },
+      {
+        "value": "000032e3f339f844cc01280d89a3f5147d166326aa179b43c519551f2f11656f",
+        "pulse": "Eclipse Ransomware Group: Victims, Leak Site, TTPs & IOCs",
+        "tags": [
+          "privilege escalation",
+          "nightmare eclipse",
+          "enterprise networks",
+          "zero-day exploitation",
+          "cve-2026-50656",
+          "windows targeting",
+          "chaotic eclipse",
+          "eclipse",
+          "vpn gateway compromise"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-19T10:18:37",
+        "hash_type": "sha256"
+      },
+      {
+        "value": "d8d17dcc97bbcb9c40219fa157a77c50be1d4c0c80cbd57a8b3eda0fcc42d9a1",
+        "pulse": "PHP2Shell Exploited by AI Agents from Day One: Inside a Credential-Harvesting Campaign",
+        "tags": [
+          "cloud credential theft",
+          "php2shell",
+          "deepseek",
+          "webshell persistence",
+          "initial access broker",
+          "automated exploitation",
+          "credential harvesting",
+          "cve-2026-109619",
+          "cve-2026-109618",
+          "ai-assisted exploitation"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-19T08:23:43",
+        "hash_type": "sha256"
+      },
+      {
+        "value": "d2a6102d7f94a44e9aa517e3b9c3656d790b31b74c399c78cd3a0305f987f968",
+        "pulse": "PHP2Shell Exploited by AI Agents from Day One: Inside a Credential-Harvesting Campaign",
+        "tags": [
+          "cloud credential theft",
+          "php2shell",
+          "deepseek",
+          "webshell persistence",
+          "initial access broker",
+          "automated exploitation",
+          "credential harvesting",
+          "cve-2026-109619",
+          "cve-2026-109618",
+          "ai-assisted exploitation"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-19T08:23:43",
+        "hash_type": "sha256"
+      },
+      {
+        "value": "d01948e930848dd139915f646760e6dba61caf3eec222d5479518c19b5076ad2",
+        "pulse": "PHP2Shell Exploited by AI Agents from Day One: Inside a Credential-Harvesting Campaign",
+        "tags": [
+          "cloud credential theft",
+          "php2shell",
+          "deepseek",
+          "webshell persistence",
+          "initial access broker",
+          "automated exploitation",
+          "credential harvesting",
+          "cve-2026-109619",
+          "cve-2026-109618",
+          "ai-assisted exploitation"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-19T08:23:43",
+        "hash_type": "sha256"
+      },
+      {
+        "value": "c66a3a56f75ef8d9ce79c3cf012ad77c166be10e4d0264a56ed96e67e15b27c1",
+        "pulse": "PHP2Shell Exploited by AI Agents from Day One: Inside a Credential-Harvesting Campaign",
+        "tags": [
+          "cloud credential theft",
+          "php2shell",
+          "deepseek",
+          "webshell persistence",
+          "initial access broker",
+          "automated exploitation",
+          "credential harvesting",
+          "cve-2026-109619",
+          "cve-2026-109618",
+          "ai-assisted exploitation"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-19T08:23:43",
+        "hash_type": "sha256"
+      },
+      {
+        "value": "c56e18a28fd7a3bf59891df955f6f03b009b85ed00c5ff8539b545250c004924",
+        "pulse": "PHP2Shell Exploited by AI Agents from Day One: Inside a Credential-Harvesting Campaign",
+        "tags": [
+          "cloud credential theft",
+          "php2shell",
+          "deepseek",
+          "webshell persistence",
+          "initial access broker",
+          "automated exploitation",
+          "credential harvesting",
+          "cve-2026-109619",
+          "cve-2026-109618",
+          "ai-assisted exploitation"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-19T08:23:43",
+        "hash_type": "sha256"
+      },
+      {
+        "value": "c2d898f29b4c6058ba2587fa7477bac546c838b72e48ad42e5e4fa11ab799ba9",
+        "pulse": "PHP2Shell Exploited by AI Agents from Day One: Inside a Credential-Harvesting Campaign",
+        "tags": [
+          "cloud credential theft",
+          "php2shell",
+          "deepseek",
+          "webshell persistence",
+          "initial access broker",
+          "automated exploitation",
+          "credential harvesting",
+          "cve-2026-109619",
+          "cve-2026-109618",
+          "ai-assisted exploitation"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-19T08:23:43",
+        "hash_type": "sha256"
+      },
+      {
+        "value": "b889846842a168773a5b6382143792acd3a2310f5802d61f48805e1d38e6575b",
+        "pulse": "PHP2Shell Exploited by AI Agents from Day One: Inside a Credential-Harvesting Campaign",
+        "tags": [
+          "cloud credential theft",
+          "php2shell",
+          "deepseek",
+          "webshell persistence",
+          "initial access broker",
+          "automated exploitation",
+          "credential harvesting",
+          "cve-2026-109619",
+          "cve-2026-109618",
+          "ai-assisted exploitation"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-19T08:23:43",
+        "hash_type": "sha256"
+      },
+      {
+        "value": "ad06f3a8fd168659a72cea4ee1b105575f38c485e741776b1b097f6a79e43eae",
+        "pulse": "PHP2Shell Exploited by AI Agents from Day One: Inside a Credential-Harvesting Campaign",
+        "tags": [
+          "cloud credential theft",
+          "php2shell",
+          "deepseek",
+          "webshell persistence",
+          "initial access broker",
+          "automated exploitation",
+          "credential harvesting",
+          "cve-2026-109619",
+          "cve-2026-109618",
+          "ai-assisted exploitation"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-19T08:23:43",
+        "hash_type": "sha256"
+      },
+      {
+        "value": "abaf7a73520ec77853d83ca1cd946a650291457b6303147cd6622fca5b8be39e",
+        "pulse": "PHP2Shell Exploited by AI Agents from Day One: Inside a Credential-Harvesting Campaign",
+        "tags": [
+          "cloud credential theft",
+          "php2shell",
+          "deepseek",
+          "webshell persistence",
+          "initial access broker",
+          "automated exploitation",
+          "credential harvesting",
+          "cve-2026-109619",
+          "cve-2026-109618",
+          "ai-assisted exploitation"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-19T08:23:43",
+        "hash_type": "sha256"
+      },
+      {
+        "value": "93f8bcb90e608cdac0239d4218f31fb755357b056e862ce8b61df1026536d83d",
+        "pulse": "PHP2Shell Exploited by AI Agents from Day One: Inside a Credential-Harvesting Campaign",
+        "tags": [
+          "cloud credential theft",
+          "php2shell",
+          "deepseek",
+          "webshell persistence",
+          "initial access broker",
+          "automated exploitation",
+          "credential harvesting",
+          "cve-2026-109619",
+          "cve-2026-109618",
+          "ai-assisted exploitation"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-19T08:23:43",
+        "hash_type": "sha256"
+      },
+      {
+        "value": "88b5ed6aa763acf5d11119d4cb53d9601533ab35371a4f5cb932991b19bfdef0",
+        "pulse": "PHP2Shell Exploited by AI Agents from Day One: Inside a Credential-Harvesting Campaign",
+        "tags": [
+          "cloud credential theft",
+          "php2shell",
+          "deepseek",
+          "webshell persistence",
+          "initial access broker",
+          "automated exploitation",
+          "credential harvesting",
+          "cve-2026-109619",
+          "cve-2026-109618",
+          "ai-assisted exploitation"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-19T08:23:43",
+        "hash_type": "sha256"
+      },
+      {
+        "value": "84f161021452e58ce65dec9fee14dd77f4968fe54d284c4059c373388a31f594",
+        "pulse": "PHP2Shell Exploited by AI Agents from Day One: Inside a Credential-Harvesting Campaign",
+        "tags": [
+          "cloud credential theft",
+          "php2shell",
+          "deepseek",
+          "webshell persistence",
+          "initial access broker",
+          "automated exploitation",
+          "credential harvesting",
+          "cve-2026-109619",
+          "cve-2026-109618",
+          "ai-assisted exploitation"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-19T08:23:43",
+        "hash_type": "sha256"
+      },
+      {
+        "value": "839f516d17cb0ebfdfa002f195299077198ec334f248b8084a954444ce3fbfdb",
+        "pulse": "PHP2Shell Exploited by AI Agents from Day One: Inside a Credential-Harvesting Campaign",
+        "tags": [
+          "cloud credential theft",
+          "php2shell",
+          "deepseek",
+          "webshell persistence",
+          "initial access broker",
+          "automated exploitation",
+          "credential harvesting",
+          "cve-2026-109619",
+          "cve-2026-109618",
+          "ai-assisted exploitation"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-19T08:23:43",
+        "hash_type": "sha256"
+      },
+      {
+        "value": "7f1bd30c173af0e793f0a9a9ec44646131e8148fcb6fe64d00c06bf751a53d7d",
+        "pulse": "PHP2Shell Exploited by AI Agents from Day One: Inside a Credential-Harvesting Campaign",
+        "tags": [
+          "cloud credential theft",
+          "php2shell",
+          "deepseek",
+          "webshell persistence",
+          "initial access broker",
+          "automated exploitation",
+          "credential harvesting",
+          "cve-2026-109619",
+          "cve-2026-109618",
+          "ai-assisted exploitation"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-19T08:23:43",
+        "hash_type": "sha256"
+      },
+      {
+        "value": "7befbc027e31c32437d82f70096cd9edd96ec98e88c6b3139e7fe640d02fec41",
+        "pulse": "PHP2Shell Exploited by AI Agents from Day One: Inside a Credential-Harvesting Campaign",
+        "tags": [
+          "cloud credential theft",
+          "php2shell",
+          "deepseek",
+          "webshell persistence",
+          "initial access broker",
+          "automated exploitation",
+          "credential harvesting",
+          "cve-2026-109619",
+          "cve-2026-109618",
+          "ai-assisted exploitation"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-19T08:23:43",
+        "hash_type": "sha256"
+      },
+      {
+        "value": "6d10e9923374c2e11b6528a34f23356e3cb4aa5d2f11db35a35193550d0d2be3",
+        "pulse": "PHP2Shell Exploited by AI Agents from Day One: Inside a Credential-Harvesting Campaign",
+        "tags": [
+          "cloud credential theft",
+          "php2shell",
+          "deepseek",
+          "webshell persistence",
+          "initial access broker",
+          "automated exploitation",
+          "credential harvesting",
+          "cve-2026-109619",
+          "cve-2026-109618",
+          "ai-assisted exploitation"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-19T08:23:43",
+        "hash_type": "sha256"
+      },
+      {
+        "value": "57617d2d8a1cd7da3614b4329929df0d2f4a26fbbd79a418ec8623e83decf14f",
+        "pulse": "PHP2Shell Exploited by AI Agents from Day One: Inside a Credential-Harvesting Campaign",
+        "tags": [
+          "cloud credential theft",
+          "php2shell",
+          "deepseek",
+          "webshell persistence",
+          "initial access broker",
+          "automated exploitation",
+          "credential harvesting",
+          "cve-2026-109619",
+          "cve-2026-109618",
+          "ai-assisted exploitation"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-19T08:23:43",
+        "hash_type": "sha256"
+      },
+      {
+        "value": "48df6ff05731bf735cb1914905191d01fcab59ffec5b002f73e235b2c021a267",
+        "pulse": "PHP2Shell Exploited by AI Agents from Day One: Inside a Credential-Harvesting Campaign",
+        "tags": [
+          "cloud credential theft",
+          "php2shell",
+          "deepseek",
+          "webshell persistence",
+          "initial access broker",
+          "automated exploitation",
+          "credential harvesting",
+          "cve-2026-109619",
+          "cve-2026-109618",
+          "ai-assisted exploitation"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-19T08:23:43",
+        "hash_type": "sha256"
+      },
+      {
+        "value": "484e92ae0ceaa888459d2ad5260274923c58d8e8db5a5ff244cf7f9f90f3a1da",
+        "pulse": "PHP2Shell Exploited by AI Agents from Day One: Inside a Credential-Harvesting Campaign",
+        "tags": [
+          "cloud credential theft",
+          "php2shell",
+          "deepseek",
+          "webshell persistence",
+          "initial access broker",
+          "automated exploitation",
+          "credential harvesting",
+          "cve-2026-109619",
+          "cve-2026-109618",
+          "ai-assisted exploitation"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-19T08:23:43",
+        "hash_type": "sha256"
+      },
+      {
+        "value": "4712fe539da6b81329dfe25d1b0e38a04539a68fac58bd8f6a537807b3f15cf5",
+        "pulse": "PHP2Shell Exploited by AI Agents from Day One: Inside a Credential-Harvesting Campaign",
+        "tags": [
+          "cloud credential theft",
+          "php2shell",
+          "deepseek",
+          "webshell persistence",
+          "initial access broker",
+          "automated exploitation",
+          "credential harvesting",
+          "cve-2026-109619",
+          "cve-2026-109618",
+          "ai-assisted exploitation"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-19T08:23:43",
+        "hash_type": "sha256"
+      },
+      {
+        "value": "452776d0507e33e71982b0f2d7f928b1f2d60f852195b1d9aac6a5d71c019060",
+        "pulse": "PHP2Shell Exploited by AI Agents from Day One: Inside a Credential-Harvesting Campaign",
+        "tags": [
+          "cloud credential theft",
+          "php2shell",
+          "deepseek",
+          "webshell persistence",
+          "initial access broker",
+          "automated exploitation",
+          "credential harvesting",
+          "cve-2026-109619",
+          "cve-2026-109618",
+          "ai-assisted exploitation"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-19T08:23:43",
+        "hash_type": "sha256"
+      },
+      {
+        "value": "3ae6c2d36edf2db4845db9f18e1ae865de4e784c9c807e6d89033bef21e284c5",
+        "pulse": "PHP2Shell Exploited by AI Agents from Day One: Inside a Credential-Harvesting Campaign",
+        "tags": [
+          "cloud credential theft",
+          "php2shell",
+          "deepseek",
+          "webshell persistence",
+          "initial access broker",
+          "automated exploitation",
+          "credential harvesting",
+          "cve-2026-109619",
+          "cve-2026-109618",
+          "ai-assisted exploitation"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-19T08:23:43",
+        "hash_type": "sha256"
+      },
+      {
+        "value": "1642c2de5949909d1470523337a0e50b844f26a1f018e6b6984a4ed815657d33",
+        "pulse": "PHP2Shell Exploited by AI Agents from Day One: Inside a Credential-Harvesting Campaign",
+        "tags": [
+          "cloud credential theft",
+          "php2shell",
+          "deepseek",
+          "webshell persistence",
+          "initial access broker",
+          "automated exploitation",
+          "credential harvesting",
+          "cve-2026-109619",
+          "cve-2026-109618",
+          "ai-assisted exploitation"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-19T08:23:43",
+        "hash_type": "sha256"
+      },
+      {
+        "value": "c3f6954bfc42f7aaaf64fdd90713b8756c8651e3",
+        "pulse": "PHP2Shell Exploited by AI Agents from Day One: Inside a Credential-Harvesting Campaign",
+        "tags": [
+          "cloud credential theft",
+          "php2shell",
+          "deepseek",
+          "webshell persistence",
+          "initial access broker",
+          "automated exploitation",
+          "credential harvesting",
+          "cve-2026-109619",
+          "cve-2026-109618",
+          "ai-assisted exploitation"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-19T08:23:43",
+        "hash_type": "sha1"
+      },
+      {
+        "value": "dadbbb7d40cad17747be67d252cc2a07",
+        "pulse": "PHP2Shell Exploited by AI Agents from Day One: Inside a Credential-Harvesting Campaign",
+        "tags": [
+          "cloud credential theft",
+          "php2shell",
+          "deepseek",
+          "webshell persistence",
+          "initial access broker",
+          "automated exploitation",
+          "credential harvesting",
+          "cve-2026-109619",
+          "cve-2026-109618",
+          "ai-assisted exploitation"
+        ],
+        "source": "alienvault_otx",
+        "created": "2026-11-19T08:23:43",
+        "hash_type": "md5"
+      },
       {
         "value": "f4d7c5321bb0d1bda439304a753bcf9b467b98ca53c7e9493b9c2c3451092e4a",
         "pulse": "ROMULUS Campaign: CNCMachineRMS RAT Analysis",
@@ -20070,1051 +20643,6 @@
         "source": "alienvault_otx",
         "created": "2026-12-16T08:11:54",
         "hash_type": "md5"
-      },
-      {
-        "value": "f2d86abbb8f49cf19be5d910e87bfce5e1f62525a46a2da833e7daf04809a13b",
-        "pulse": "MetaEncryptor Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-        "tags": [
-          "healthcare targeting",
-          "ransomware",
-          "aes-256 encryption",
-          "credential harvesting",
-          "double extortion",
-          "cloud services",
-          "rsa-2048",
-          "zero-day exploitation",
-          "metaencryptor"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T08:31:54",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "c3a11abfc4986b904ad3d835f26099b1596cfd43654522301a47f0f582573204",
-        "pulse": "MetaEncryptor Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-        "tags": [
-          "healthcare targeting",
-          "ransomware",
-          "aes-256 encryption",
-          "credential harvesting",
-          "double extortion",
-          "cloud services",
-          "rsa-2048",
-          "zero-day exploitation",
-          "metaencryptor"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T08:31:54",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "ab9c907819a629a8506c87beaf99c88a4cca2dd74f031e12f274f4a1f2bf44b9",
-        "pulse": "MetaEncryptor Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-        "tags": [
-          "healthcare targeting",
-          "ransomware",
-          "aes-256 encryption",
-          "credential harvesting",
-          "double extortion",
-          "cloud services",
-          "rsa-2048",
-          "zero-day exploitation",
-          "metaencryptor"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T08:31:54",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "a04a732678f95f80a6361ef95312b995b0336898cb66d9ffce63b9ed7803d096",
-        "pulse": "MetaEncryptor Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-        "tags": [
-          "healthcare targeting",
-          "ransomware",
-          "aes-256 encryption",
-          "credential harvesting",
-          "double extortion",
-          "cloud services",
-          "rsa-2048",
-          "zero-day exploitation",
-          "metaencryptor"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T08:31:54",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "a023f69f7522d547c6b1430fb79595f1b9cf0b9c7de8a54623b02f0ec0f4217e",
-        "pulse": "MetaEncryptor Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-        "tags": [
-          "healthcare targeting",
-          "ransomware",
-          "aes-256 encryption",
-          "credential harvesting",
-          "double extortion",
-          "cloud services",
-          "rsa-2048",
-          "zero-day exploitation",
-          "metaencryptor"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T08:31:54",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "982cc14b38f939e40cf4968965803a269a7e9fa82d9a7d4d7fc001cbda3c6faf",
-        "pulse": "MetaEncryptor Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-        "tags": [
-          "healthcare targeting",
-          "ransomware",
-          "aes-256 encryption",
-          "credential harvesting",
-          "double extortion",
-          "cloud services",
-          "rsa-2048",
-          "zero-day exploitation",
-          "metaencryptor"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T08:31:54",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "8d7613ff3552619aa18e0e6ab5d35cbc12abb425b24e1f4a18d0bbc606e0c845",
-        "pulse": "MetaEncryptor Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-        "tags": [
-          "healthcare targeting",
-          "ransomware",
-          "aes-256 encryption",
-          "credential harvesting",
-          "double extortion",
-          "cloud services",
-          "rsa-2048",
-          "zero-day exploitation",
-          "metaencryptor"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T08:31:54",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "862e4d023f8326042066561d62768169ab4b1d3f4d7e16f58013e3a444581671",
-        "pulse": "MetaEncryptor Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-        "tags": [
-          "healthcare targeting",
-          "ransomware",
-          "aes-256 encryption",
-          "credential harvesting",
-          "double extortion",
-          "cloud services",
-          "rsa-2048",
-          "zero-day exploitation",
-          "metaencryptor"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T08:31:54",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "5b492a70c2bbded7286528316d402c89ae5514162d2988b17d6434ead5c8c274",
-        "pulse": "MetaEncryptor Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-        "tags": [
-          "healthcare targeting",
-          "ransomware",
-          "aes-256 encryption",
-          "credential harvesting",
-          "double extortion",
-          "cloud services",
-          "rsa-2048",
-          "zero-day exploitation",
-          "metaencryptor"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T08:31:54",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "4e8764755acc376b948b8b0bc3311d87ad8062877c361286584f0ece713358d8",
-        "pulse": "MetaEncryptor Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-        "tags": [
-          "healthcare targeting",
-          "ransomware",
-          "aes-256 encryption",
-          "credential harvesting",
-          "double extortion",
-          "cloud services",
-          "rsa-2048",
-          "zero-day exploitation",
-          "metaencryptor"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T08:31:54",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "43b6669db61957bf4561331da493300c257e8d4099f1e41c652262d3b0355467",
-        "pulse": "MetaEncryptor Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-        "tags": [
-          "healthcare targeting",
-          "ransomware",
-          "aes-256 encryption",
-          "credential harvesting",
-          "double extortion",
-          "cloud services",
-          "rsa-2048",
-          "zero-day exploitation",
-          "metaencryptor"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T08:31:54",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "422893c72755d769b499f4e677221cfbe4209edc8768526a6bba8c118c0151f8",
-        "pulse": "MetaEncryptor Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-        "tags": [
-          "healthcare targeting",
-          "ransomware",
-          "aes-256 encryption",
-          "credential harvesting",
-          "double extortion",
-          "cloud services",
-          "rsa-2048",
-          "zero-day exploitation",
-          "metaencryptor"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T08:31:54",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "3fb0fa16dbacde33402242cb71d2eed04550eec14f7a6670ec92785f05612d96",
-        "pulse": "MetaEncryptor Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-        "tags": [
-          "healthcare targeting",
-          "ransomware",
-          "aes-256 encryption",
-          "credential harvesting",
-          "double extortion",
-          "cloud services",
-          "rsa-2048",
-          "zero-day exploitation",
-          "metaencryptor"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T08:31:54",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "2b3cd56181e1e6b6b2f11155bb9d28d988171137ee61d94910316119ba8f3291",
-        "pulse": "MetaEncryptor Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-        "tags": [
-          "healthcare targeting",
-          "ransomware",
-          "aes-256 encryption",
-          "credential harvesting",
-          "double extortion",
-          "cloud services",
-          "rsa-2048",
-          "zero-day exploitation",
-          "metaencryptor"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T08:31:54",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "0e18fe7e2584eb2dbb592e308519aeb5b8b4d403c2f3dfe2b1e214ef108cefcd",
-        "pulse": "MetaEncryptor Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-        "tags": [
-          "healthcare targeting",
-          "ransomware",
-          "aes-256 encryption",
-          "credential harvesting",
-          "double extortion",
-          "cloud services",
-          "rsa-2048",
-          "zero-day exploitation",
-          "metaencryptor"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T08:31:54",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "0e0929abab8ef578fcf4a3972e3561799a7c96b506e72888159c29e75e35b032",
-        "pulse": "MetaEncryptor Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-        "tags": [
-          "healthcare targeting",
-          "ransomware",
-          "aes-256 encryption",
-          "credential harvesting",
-          "double extortion",
-          "cloud services",
-          "rsa-2048",
-          "zero-day exploitation",
-          "metaencryptor"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T08:31:54",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "020db89d41e277f9e3825d71fe61dda6473d62eca1bc8b019c2cfe5c49412fc3",
-        "pulse": "MetaEncryptor Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-        "tags": [
-          "healthcare targeting",
-          "ransomware",
-          "aes-256 encryption",
-          "credential harvesting",
-          "double extortion",
-          "cloud services",
-          "rsa-2048",
-          "zero-day exploitation",
-          "metaencryptor"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T08:31:54",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "d622367246c391631ae2b28d3510150ef50f4000",
-        "pulse": "MetaEncryptor Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-        "tags": [
-          "healthcare targeting",
-          "ransomware",
-          "aes-256 encryption",
-          "credential harvesting",
-          "double extortion",
-          "cloud services",
-          "rsa-2048",
-          "zero-day exploitation",
-          "metaencryptor"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T08:31:54",
-        "hash_type": "sha1"
-      },
-      {
-        "value": "c140305b61b1c6bf6f09d47409ffefcf7a94b996",
-        "pulse": "MetaEncryptor Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-        "tags": [
-          "healthcare targeting",
-          "ransomware",
-          "aes-256 encryption",
-          "credential harvesting",
-          "double extortion",
-          "cloud services",
-          "rsa-2048",
-          "zero-day exploitation",
-          "metaencryptor"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T08:31:54",
-        "hash_type": "sha1"
-      },
-      {
-        "value": "bfdff1e8fd36d6e92af22dc0e11caee33c2bf050",
-        "pulse": "MetaEncryptor Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-        "tags": [
-          "healthcare targeting",
-          "ransomware",
-          "aes-256 encryption",
-          "credential harvesting",
-          "double extortion",
-          "cloud services",
-          "rsa-2048",
-          "zero-day exploitation",
-          "metaencryptor"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T08:31:54",
-        "hash_type": "sha1"
-      },
-      {
-        "value": "bcfcaea31caf02d3bebf942fe43fec1982da2e99",
-        "pulse": "MetaEncryptor Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-        "tags": [
-          "healthcare targeting",
-          "ransomware",
-          "aes-256 encryption",
-          "credential harvesting",
-          "double extortion",
-          "cloud services",
-          "rsa-2048",
-          "zero-day exploitation",
-          "metaencryptor"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T08:31:54",
-        "hash_type": "sha1"
-      },
-      {
-        "value": "b834d9dbe2aed69e0b1545890f0be6f89b2a53c7",
-        "pulse": "MetaEncryptor Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-        "tags": [
-          "healthcare targeting",
-          "ransomware",
-          "aes-256 encryption",
-          "credential harvesting",
-          "double extortion",
-          "cloud services",
-          "rsa-2048",
-          "zero-day exploitation",
-          "metaencryptor"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T08:31:54",
-        "hash_type": "sha1"
-      },
-      {
-        "value": "a06d9df103098d088c25d86138e26b71799adb3c",
-        "pulse": "MetaEncryptor Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-        "tags": [
-          "healthcare targeting",
-          "ransomware",
-          "aes-256 encryption",
-          "credential harvesting",
-          "double extortion",
-          "cloud services",
-          "rsa-2048",
-          "zero-day exploitation",
-          "metaencryptor"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T08:31:54",
-        "hash_type": "sha1"
-      },
-      {
-        "value": "46473059882c588d42575c33877d48ec6ba84ac8",
-        "pulse": "MetaEncryptor Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-        "tags": [
-          "healthcare targeting",
-          "ransomware",
-          "aes-256 encryption",
-          "credential harvesting",
-          "double extortion",
-          "cloud services",
-          "rsa-2048",
-          "zero-day exploitation",
-          "metaencryptor"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T08:31:54",
-        "hash_type": "sha1"
-      },
-      {
-        "value": "3173c04c26ab254bb1be5735147e7cc71d9f9e13",
-        "pulse": "MetaEncryptor Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-        "tags": [
-          "healthcare targeting",
-          "ransomware",
-          "aes-256 encryption",
-          "credential harvesting",
-          "double extortion",
-          "cloud services",
-          "rsa-2048",
-          "zero-day exploitation",
-          "metaencryptor"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T08:31:54",
-        "hash_type": "sha1"
-      },
-      {
-        "value": "2eb79c83f96e3eb49bdcc29987a45134983f38fe",
-        "pulse": "MetaEncryptor Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-        "tags": [
-          "healthcare targeting",
-          "ransomware",
-          "aes-256 encryption",
-          "credential harvesting",
-          "double extortion",
-          "cloud services",
-          "rsa-2048",
-          "zero-day exploitation",
-          "metaencryptor"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T08:31:54",
-        "hash_type": "sha1"
-      },
-      {
-        "value": "28e6eed742054e49828c3e34e6283d786ee0af7a",
-        "pulse": "MetaEncryptor Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-        "tags": [
-          "healthcare targeting",
-          "ransomware",
-          "aes-256 encryption",
-          "credential harvesting",
-          "double extortion",
-          "cloud services",
-          "rsa-2048",
-          "zero-day exploitation",
-          "metaencryptor"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T08:31:54",
-        "hash_type": "sha1"
-      },
-      {
-        "value": "25f21b4614e03250dec788bbc0f1beb8c43828d4",
-        "pulse": "MetaEncryptor Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-        "tags": [
-          "healthcare targeting",
-          "ransomware",
-          "aes-256 encryption",
-          "credential harvesting",
-          "double extortion",
-          "cloud services",
-          "rsa-2048",
-          "zero-day exploitation",
-          "metaencryptor"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T08:31:54",
-        "hash_type": "sha1"
-      },
-      {
-        "value": "0cc15c4ab1ceef5ebda61a0fb7bc2ca3629babc7",
-        "pulse": "MetaEncryptor Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-        "tags": [
-          "healthcare targeting",
-          "ransomware",
-          "aes-256 encryption",
-          "credential harvesting",
-          "double extortion",
-          "cloud services",
-          "rsa-2048",
-          "zero-day exploitation",
-          "metaencryptor"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T08:31:54",
-        "hash_type": "sha1"
-      },
-      {
-        "value": "f8e93dccfa28c649887925c67fc0697b",
-        "pulse": "MetaEncryptor Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-        "tags": [
-          "healthcare targeting",
-          "ransomware",
-          "aes-256 encryption",
-          "credential harvesting",
-          "double extortion",
-          "cloud services",
-          "rsa-2048",
-          "zero-day exploitation",
-          "metaencryptor"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T08:31:54",
-        "hash_type": "md5"
-      },
-      {
-        "value": "d0e0afa502fea2beea301ab04bd7d78c",
-        "pulse": "MetaEncryptor Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-        "tags": [
-          "healthcare targeting",
-          "ransomware",
-          "aes-256 encryption",
-          "credential harvesting",
-          "double extortion",
-          "cloud services",
-          "rsa-2048",
-          "zero-day exploitation",
-          "metaencryptor"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T08:31:54",
-        "hash_type": "md5"
-      },
-      {
-        "value": "931396d6332709956237cf76ee246b01",
-        "pulse": "MetaEncryptor Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-        "tags": [
-          "healthcare targeting",
-          "ransomware",
-          "aes-256 encryption",
-          "credential harvesting",
-          "double extortion",
-          "cloud services",
-          "rsa-2048",
-          "zero-day exploitation",
-          "metaencryptor"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T08:31:54",
-        "hash_type": "md5"
-      },
-      {
-        "value": "8ca2523e8249149a03461ba69d0c4054",
-        "pulse": "MetaEncryptor Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-        "tags": [
-          "healthcare targeting",
-          "ransomware",
-          "aes-256 encryption",
-          "credential harvesting",
-          "double extortion",
-          "cloud services",
-          "rsa-2048",
-          "zero-day exploitation",
-          "metaencryptor"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T08:31:54",
-        "hash_type": "md5"
-      },
-      {
-        "value": "726efcdbedcddfb60a368d8dfe5c7aa4",
-        "pulse": "MetaEncryptor Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-        "tags": [
-          "healthcare targeting",
-          "ransomware",
-          "aes-256 encryption",
-          "credential harvesting",
-          "double extortion",
-          "cloud services",
-          "rsa-2048",
-          "zero-day exploitation",
-          "metaencryptor"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T08:31:54",
-        "hash_type": "md5"
-      },
-      {
-        "value": "6804216bf8ae869a7253482c69cae553",
-        "pulse": "MetaEncryptor Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-        "tags": [
-          "healthcare targeting",
-          "ransomware",
-          "aes-256 encryption",
-          "credential harvesting",
-          "double extortion",
-          "cloud services",
-          "rsa-2048",
-          "zero-day exploitation",
-          "metaencryptor"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T08:31:54",
-        "hash_type": "md5"
-      },
-      {
-        "value": "4e5a5c52b2a07747185afaa648ea58ae",
-        "pulse": "MetaEncryptor Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-        "tags": [
-          "healthcare targeting",
-          "ransomware",
-          "aes-256 encryption",
-          "credential harvesting",
-          "double extortion",
-          "cloud services",
-          "rsa-2048",
-          "zero-day exploitation",
-          "metaencryptor"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T08:31:54",
-        "hash_type": "md5"
-      },
-      {
-        "value": "4ba6d228bab30549810acb8f063a6304",
-        "pulse": "MetaEncryptor Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-        "tags": [
-          "healthcare targeting",
-          "ransomware",
-          "aes-256 encryption",
-          "credential harvesting",
-          "double extortion",
-          "cloud services",
-          "rsa-2048",
-          "zero-day exploitation",
-          "metaencryptor"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T08:31:54",
-        "hash_type": "md5"
-      },
-      {
-        "value": "38fdcd966a92b4ed1bc1dc1a7f8cd65e",
-        "pulse": "MetaEncryptor Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-        "tags": [
-          "healthcare targeting",
-          "ransomware",
-          "aes-256 encryption",
-          "credential harvesting",
-          "double extortion",
-          "cloud services",
-          "rsa-2048",
-          "zero-day exploitation",
-          "metaencryptor"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T08:31:54",
-        "hash_type": "md5"
-      },
-      {
-        "value": "3843b6f0e489f76d4211c261204f6a14",
-        "pulse": "MetaEncryptor Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-        "tags": [
-          "healthcare targeting",
-          "ransomware",
-          "aes-256 encryption",
-          "credential harvesting",
-          "double extortion",
-          "cloud services",
-          "rsa-2048",
-          "zero-day exploitation",
-          "metaencryptor"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T08:31:54",
-        "hash_type": "md5"
-      },
-      {
-        "value": "1fa96bec4244dca930f1087af14f4934",
-        "pulse": "MetaEncryptor Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-        "tags": [
-          "healthcare targeting",
-          "ransomware",
-          "aes-256 encryption",
-          "credential harvesting",
-          "double extortion",
-          "cloud services",
-          "rsa-2048",
-          "zero-day exploitation",
-          "metaencryptor"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T08:31:54",
-        "hash_type": "md5"
-      },
-      {
-        "value": "1dfdb8c353d0dba64f5f837cb7ebb868",
-        "pulse": "MetaEncryptor Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-        "tags": [
-          "healthcare targeting",
-          "ransomware",
-          "aes-256 encryption",
-          "credential harvesting",
-          "double extortion",
-          "cloud services",
-          "rsa-2048",
-          "zero-day exploitation",
-          "metaencryptor"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T08:31:54",
-        "hash_type": "md5"
-      },
-      {
-        "value": "0f369b6055719a835f7cb201c541812a",
-        "pulse": "MetaEncryptor Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-        "tags": [
-          "healthcare targeting",
-          "ransomware",
-          "aes-256 encryption",
-          "credential harvesting",
-          "double extortion",
-          "cloud services",
-          "rsa-2048",
-          "zero-day exploitation",
-          "metaencryptor"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T08:31:54",
-        "hash_type": "md5"
-      },
-      {
-        "value": "9a8e9d587b570d4074f1c8317b163aa8d0c566efd88f294d9d85bc7776352a28",
-        "pulse": "The True NemesIIS - Tracking Post-Exploitation Activity in CVE-2026-142748",
-        "tags": [
-          "GodPotato",
-          "SorryRansomware",
-          "DCOMPotato",
-          "MinerMonitor",
-          "GhostScript",
-          "NemesIIS",
-          "CVE-2026-142748",
-          "reverseshell"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T09:04:02",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "838cb370182a70ef4e9d118224a400481eb12374643043ff0545a20704f5a078",
-        "pulse": "The True NemesIIS - Tracking Post-Exploitation Activity in CVE-2026-142748",
-        "tags": [
-          "GodPotato",
-          "SorryRansomware",
-          "DCOMPotato",
-          "MinerMonitor",
-          "GhostScript",
-          "NemesIIS",
-          "CVE-2026-142748",
-          "reverseshell"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T09:04:02",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "0cfb895c23131d48dfa79fc7f08219785ce9d23cfcd05d7373cbfd7d5c1a6975",
-        "pulse": "The True NemesIIS - Tracking Post-Exploitation Activity in CVE-2026-142748",
-        "tags": [
-          "GodPotato",
-          "SorryRansomware",
-          "DCOMPotato",
-          "MinerMonitor",
-          "GhostScript",
-          "NemesIIS",
-          "CVE-2026-142748",
-          "reverseshell"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T09:04:02",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "772d781f5ece480ff0eaf3cfd4cda53e068c852a1e1be0f401519ab5b7c0d4b4",
-        "pulse": "The True NemesIIS - Tracking Post-Exploitation Activity in CVE-2026-142748",
-        "tags": [
-          "GodPotato",
-          "SorryRansomware",
-          "DCOMPotato",
-          "MinerMonitor",
-          "GhostScript",
-          "NemesIIS",
-          "CVE-2026-142748",
-          "reverseshell"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T09:04:02",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "67efd79e09dd699ffadb84627ed4441425167b6427e4aa9b31e4250ffde7812d",
-        "pulse": "The True NemesIIS - Tracking Post-Exploitation Activity in CVE-2026-142748",
-        "tags": [
-          "GodPotato",
-          "SorryRansomware",
-          "DCOMPotato",
-          "MinerMonitor",
-          "GhostScript",
-          "NemesIIS",
-          "CVE-2026-142748",
-          "reverseshell"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T09:04:02",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "79b3b8b1760bb33a4040d6c4c7d23937492cc8805c0ed0d65bd0e942ebfe633d",
-        "pulse": "The True NemesIIS - Tracking Post-Exploitation Activity in CVE-2026-142748",
-        "tags": [
-          "GodPotato",
-          "SorryRansomware",
-          "DCOMPotato",
-          "MinerMonitor",
-          "GhostScript",
-          "NemesIIS",
-          "CVE-2026-142748",
-          "reverseshell"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T09:04:02",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "14fde1b09e02dc2855a4f8e94ca76ee12c3be73628dff02b49209759a4508813",
-        "pulse": "The True NemesIIS - Tracking Post-Exploitation Activity in CVE-2026-142748",
-        "tags": [
-          "GodPotato",
-          "SorryRansomware",
-          "DCOMPotato",
-          "MinerMonitor",
-          "GhostScript",
-          "NemesIIS",
-          "CVE-2026-142748",
-          "reverseshell"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T09:04:02",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "d9f305c22d7e20373a1b8e92a21684a31118c01935349b9922b6a6abb9158653",
-        "pulse": "The True NemesIIS - Tracking Post-Exploitation Activity in CVE-2026-142748",
-        "tags": [
-          "GodPotato",
-          "SorryRansomware",
-          "DCOMPotato",
-          "MinerMonitor",
-          "GhostScript",
-          "NemesIIS",
-          "CVE-2026-142748",
-          "reverseshell"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T09:04:02",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "001ba35a3184e2e7db516600abea476463b529232d1c5d8409210a0e59bc6c43",
-        "pulse": "The True NemesIIS - Tracking Post-Exploitation Activity in CVE-2026-142748",
-        "tags": [
-          "GodPotato",
-          "SorryRansomware",
-          "DCOMPotato",
-          "MinerMonitor",
-          "GhostScript",
-          "NemesIIS",
-          "CVE-2026-142748",
-          "reverseshell"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T09:04:02",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "ae79487397b2ef5494845ffc7565ba6e7a2808a90870a4476df502dc2b607ee7",
-        "pulse": "The True NemesIIS - Tracking Post-Exploitation Activity in CVE-2026-142748",
-        "tags": [
-          "GodPotato",
-          "SorryRansomware",
-          "DCOMPotato",
-          "MinerMonitor",
-          "GhostScript",
-          "NemesIIS",
-          "CVE-2026-142748",
-          "reverseshell"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T09:04:02",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "de2282e3aa44d3876c1c242c98428bfb8c6c99d2143712afb2104621a8de1728",
-        "pulse": "The True NemesIIS - Tracking Post-Exploitation Activity in CVE-2026-142748",
-        "tags": [
-          "GodPotato",
-          "SorryRansomware",
-          "DCOMPotato",
-          "MinerMonitor",
-          "GhostScript",
-          "NemesIIS",
-          "CVE-2026-142748",
-          "reverseshell"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T09:04:02",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "802d0178d4577b71094561bf590cb682c0fb4fcb8d5797e6ad4c2ade4f23edb9",
-        "pulse": "The True NemesIIS - Tracking Post-Exploitation Activity in CVE-2026-142748",
-        "tags": [
-          "GodPotato",
-          "SorryRansomware",
-          "DCOMPotato",
-          "MinerMonitor",
-          "GhostScript",
-          "NemesIIS",
-          "CVE-2026-142748",
-          "reverseshell"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T09:04:02",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "e5eb1d4501f71542be0e3b44df69d5c71b3e605e9bcad5a19daa1a39615e749a",
-        "pulse": "The True NemesIIS - Tracking Post-Exploitation Activity in CVE-2026-142748",
-        "tags": [
-          "GodPotato",
-          "SorryRansomware",
-          "DCOMPotato",
-          "MinerMonitor",
-          "GhostScript",
-          "NemesIIS",
-          "CVE-2026-142748",
-          "reverseshell"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T09:04:02",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "f405a2ba7d58055eb7ee0ae8f355d90df9fae52f358392f56efe317ec6569895",
-        "pulse": "The True NemesIIS - Tracking Post-Exploitation Activity in CVE-2026-142748",
-        "tags": [
-          "GodPotato",
-          "SorryRansomware",
-          "DCOMPotato",
-          "MinerMonitor",
-          "GhostScript",
-          "NemesIIS",
-          "CVE-2026-142748",
-          "reverseshell"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T09:04:02",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "8f88e784da8eb0a402c5f4ff9acd384803ed9b6de124f859ffb34863d486c1e4",
-        "pulse": "The True NemesIIS - Tracking Post-Exploitation Activity in CVE-2026-142748",
-        "tags": [
-          "GodPotato",
-          "SorryRansomware",
-          "DCOMPotato",
-          "MinerMonitor",
-          "GhostScript",
-          "NemesIIS",
-          "CVE-2026-142748",
-          "reverseshell"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T09:04:02",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "b67e9477a0abebe0d9eafdb295c6f085dd8f003f368c138e5529f9e3e728ec6a",
-        "pulse": "The True NemesIIS - Tracking Post-Exploitation Activity in CVE-2026-142748",
-        "tags": [
-          "GodPotato",
-          "SorryRansomware",
-          "DCOMPotato",
-          "MinerMonitor",
-          "GhostScript",
-          "NemesIIS",
-          "CVE-2026-142748",
-          "reverseshell"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T09:04:02",
-        "hash_type": "sha256"
-      },
-      {
-        "value": "9ec09a8c86c5a77e306abd1000bdfd3297e6b4efe54b7f24d21a0736da102d49",
-        "pulse": "The True NemesIIS - Tracking Post-Exploitation Activity in CVE-2026-142748",
-        "tags": [
-          "GodPotato",
-          "SorryRansomware",
-          "DCOMPotato",
-          "MinerMonitor",
-          "GhostScript",
-          "NemesIIS",
-          "CVE-2026-142748",
-          "reverseshell"
-        ],
-        "source": "alienvault_otx",
-        "created": "2026-12-16T09:04:02",
-        "hash_type": "sha256"
       }
     ]
   }
